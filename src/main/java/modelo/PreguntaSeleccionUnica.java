@@ -16,16 +16,33 @@ public class PreguntaSeleccionUnica extends Actividad {
     public PreguntaSeleccionUnica(String enunciado, String explicacion,
             int puntajeMax, int tiempoLimite, String[] opciones,
             int indiceCorrecto) {
+
         super(enunciado, explicacion, puntajeMax, tiempoLimite);
         this.opciones = opciones;
         this.indiceCorrecto = indiceCorrecto;
     }
 
+    public String[] getOpciones() {
+        return opciones;
+    }
+
+    public int getIndiceCorrecto() {
+        return indiceCorrecto;
+    }
+
     @Override
     public int evaluar(String respuesta) {
-        // Estructura inicial, falta completar la calificación
-        puntaje = 0;
-        return puntaje;
+
+        if (isRespondida() == false) {
+
+            if (opciones[indiceCorrecto].equals(respuesta)) {
+                registrarRespuesta(getPuntajeMax());
+            } else {
+                registrarRespuesta(0);
+            }
+        }
+
+        return getPuntaje();
     }
 
     @Override
@@ -35,14 +52,18 @@ public class PreguntaSeleccionUnica extends Actividad {
 
     @Override
     public String retroalimentar() {
-        return explicacion;
-    }
 
-    public String[] getOpciones() {
-        return opciones;
-    }
+        String mensaje = "";
 
-    public int getIndiceCorrecto() {
-        return indiceCorrecto;
+        if (isRespondida() == false) {
+            mensaje = "Debes responder la pregunta.";
+        } else if (esCorrecta() == true) {
+            mensaje = "¡Respuesta correcta! " + getExplicacion();
+        } else {
+            mensaje = "Respuesta incorrecta. La respuesta correcta es: "
+                    + opciones[indiceCorrecto] + "\n" + getExplicacion();
+        }
+
+        return mensaje;
     }
 }

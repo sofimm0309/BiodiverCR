@@ -8,23 +8,73 @@ package modelo;
  *
  * @author jimer
  */
-public class Temporizador {
+public class Temporizador implements Runnable {
 
-    private int segundos;
+    private volatile int segundos;
+    private volatile boolean activo;
+    private Thread hilo;
 
     public Temporizador(int segundos) {
         this.segundos = segundos;
-    }
-
-    public void iniciar() {
-        // La implementación del temporizador se realizará después
-    }
-
-    public void detener() {
-        // La implementación para detenerlo se realizará después
+        this.activo = false;
     }
 
     public int getSegundos() {
         return segundos;
+    }
+
+    public void iniciar() {
+
+        if (activo == false && segundos > 0) {
+            activo = true;
+            hilo = new Thread(this);
+            hilo.start();
+        }
+    }
+
+    @Override
+    public void run() {
+
+        while (activo == true && segundos > 0
+                && Thread.currentThread() == hilo) {
+
+            try {
+                Thread.sleep(1000);
+
+                if (activo == true
+                        && Thread.currentThread() == hilo) {
+                    segundos = segundos - 1;
+                }
+
+            } catch (InterruptedException e) {
+                return;
+            }
+        }
+
+        if (Thread.currentThread() == hilo) {
+            activo = false;
+        }
+    }
+
+    public void detener() {
+        activo = false;
+
+        if (hilo != null) {
+            hilo.interrupt();
+        }
+    }
+
+    public void reiniciar(int segundos) {
+        detener();
+        this.segundos = segundos;
+    }
+
+    public boolean tiempoAgotado() {
+
+        if (segundos <= 0) {
+            return true;
+        } else {
+            return false;
+        }
     }
 }

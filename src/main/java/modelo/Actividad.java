@@ -10,35 +10,22 @@ package modelo;
  */
 public abstract class Actividad implements Calificable {
 
-    protected String enunciado;
-    protected String explicacion;
-    protected int puntajeMax;
-    protected int tiempoLimite;
-    protected int puntaje;
+    private String enunciado;
+    private String explicacion;
+    private int puntajeMax;
+    private int tiempoLimite;
+    private int puntaje;
+    private boolean respondida;
 
     public Actividad(String enunciado, String explicacion,
             int puntajeMax, int tiempoLimite) {
+
         this.enunciado = enunciado;
         this.explicacion = explicacion;
         this.puntajeMax = puntajeMax;
         this.tiempoLimite = tiempoLimite;
         this.puntaje = 0;
-    }
-
-    public abstract int evaluar(String respuesta);
-
-    public abstract String getTipo();
-
-    public abstract String retroalimentar();
-
-    @Override
-    public int getPuntaje() {
-        return puntaje;
-    }
-
-    @Override
-    public int getPuntajeMax() {
-        return puntajeMax;
+        this.respondida = false;
     }
 
     public String getEnunciado() {
@@ -49,7 +36,47 @@ public abstract class Actividad implements Calificable {
         return explicacion;
     }
 
+    @Override
+    public int getPuntajeMax() {
+        return puntajeMax;
+    }
+
     public int getTiempoLimite() {
         return tiempoLimite;
     }
+
+    @Override
+    public int getPuntaje() {
+        return puntaje;
+    }
+
+    public boolean isRespondida() {
+        return respondida;
+    }
+
+    public void registrarRespuesta(int puntajeObtenido) {
+        if (respondida == false) {
+            puntaje = puntajeObtenido;
+            respondida = true;
+        }
+    }
+
+    public boolean esCorrecta() {
+        if (respondida == true && puntaje == puntajeMax) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    public void reiniciar() {
+        puntaje = 0;
+        respondida = false;
+    }
+
+    public abstract int evaluar(String respuesta);
+
+    public abstract String getTipo();
+
+    public abstract String retroalimentar();
 }

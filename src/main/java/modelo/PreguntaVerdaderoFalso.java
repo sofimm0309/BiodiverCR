@@ -10,15 +10,38 @@ public class PreguntaVerdaderoFalso extends Actividad {
 
     public PreguntaVerdaderoFalso(String enunciado, String explicacion,
             int puntajeMax, int tiempoLimite, boolean correcta) {
+
         super(enunciado, explicacion, puntajeMax, tiempoLimite);
         this.correcta = correcta;
     }
 
+    public boolean isCorrecta() {
+        return correcta;
+    }
+
     @Override
     public int evaluar(String respuesta) {
-        // Estructura inicial, falta completar la calificación
-        puntaje = 0;
-        return puntaje;
+
+        boolean respuestaUsuario;
+
+        if (respuesta.equals("Verdadero")) {
+            respuestaUsuario = true;
+        } else if (respuesta.equals("Falso")) {
+            respuestaUsuario = false;
+        } else {
+            return getPuntaje();
+        }
+
+        if (isRespondida() == false) {
+
+            if (respuestaUsuario == correcta) {
+                registrarRespuesta(getPuntajeMax());
+            } else {
+                registrarRespuesta(0);
+            }
+        }
+
+        return getPuntaje();
     }
 
     @Override
@@ -28,10 +51,17 @@ public class PreguntaVerdaderoFalso extends Actividad {
 
     @Override
     public String retroalimentar() {
-        return explicacion;
-    }
 
-    public boolean isCorrecta() {
-        return correcta;
+        String mensaje = "";
+
+        if (isRespondida() == false) {
+            mensaje = "Debes responder la pregunta.";
+        } else if (esCorrecta() == true) {
+            mensaje = "¡Respuesta correcta! " + getExplicacion();
+        } else {
+            mensaje = "Respuesta incorrecta. " + getExplicacion();
+        }
+
+        return mensaje;
     }
 }

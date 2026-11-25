@@ -17,27 +17,11 @@ public class ActividadPareo extends Actividad {
     public ActividadPareo(String enunciado, String explicacion,
             int puntajeMax, int tiempoLimite, String[] izquierda,
             String[] derecha, int[] paresCorrectos) {
+
         super(enunciado, explicacion, puntajeMax, tiempoLimite);
         this.izquierda = izquierda;
         this.derecha = derecha;
         this.paresCorrectos = paresCorrectos;
-    }
-
-    @Override
-    public int evaluar(String respuesta) {
-        // Estructura inicial, luego se calculará el puntaje parcial
-        puntaje = 0;
-        return puntaje;
-    }
-
-    @Override
-    public String getTipo() {
-        return "Pareo";
-    }
-
-    @Override
-    public String retroalimentar() {
-        return explicacion;
     }
 
     public String[] getIzquierda() {
@@ -50,5 +34,70 @@ public class ActividadPareo extends Actividad {
 
     public int[] getParesCorrectos() {
         return paresCorrectos;
+    }
+
+    @Override
+    public int evaluar(String respuesta) {
+
+        int aciertos = 0;
+        int puntajeObtenido = 0;
+
+        if (isRespondida() == false) {
+
+            String[] respuestas = respuesta.split(",");
+
+            if (respuestas.length != paresCorrectos.length) {
+                return getPuntaje();
+            }
+
+            for (int i = 0; i < paresCorrectos.length; i++) {
+
+                int indice = Integer.parseInt(respuestas[i]);
+
+                if (indice < 0 || indice >= derecha.length) {
+                    return getPuntaje();
+                }
+
+                if (indice == paresCorrectos[i]) {
+                    aciertos = aciertos + 1;
+                }
+            }
+
+            puntajeObtenido = (aciertos * getPuntajeMax())
+                    / paresCorrectos.length;
+
+            registrarRespuesta(puntajeObtenido);
+        }
+
+        return getPuntaje();
+    }
+
+    @Override
+    public String getTipo() {
+        return "Pareo";
+    }
+
+    @Override
+    public String retroalimentar() {
+
+        String mensaje = "";
+
+        if (isRespondida() == false) {
+            mensaje = "Debes completar la actividad.";
+        } else if (esCorrecta() == true) {
+            mensaje = "¡Todos los pares son correctos!";
+        } else if (getPuntaje() > 0) {
+            mensaje = "Algunos pares son correctos.";
+        } else {
+            mensaje = "Los pares son incorrectos.";
+        }
+
+        if (isRespondida() == true) {
+            mensaje = mensaje + "\nPuntaje: " + getPuntaje()
+                    + "/" + getPuntajeMax()
+                    + "\n" + getExplicacion();
+        }
+
+        return mensaje;
     }
 }
