@@ -3,7 +3,7 @@
  */
 package main;
 
-import controlador.ControladorLibro;
+//import controlador.ControladorLibro;
 
 /**
  *
@@ -13,8 +13,8 @@ public class Principal {
 
     public static void main(String[] args) {
 
-        ControladorLibro controlador = new ControladorLibro();
-        controlador.iniciar();
+//        ControladorLibro controlador = new ControladorLibro();
+//        controlador.iniciar();
     }
 
 }
