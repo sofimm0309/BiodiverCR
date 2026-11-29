@@ -28,59 +28,55 @@ public class VentanaLectura extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-        jPanel1 = new javax.swing.JPanel();
-        jLabel2 = new javax.swing.JLabel();
-        jButton1 = new javax.swing.JButton();
-        jButton2 = new javax.swing.JButton();
-        jButton3 = new javax.swing.JButton();
-        jLabel1 = new javax.swing.JLabel();
-        jLabel3 = new javax.swing.JLabel();
+        pnlBack = new javax.swing.JPanel();
+        txtCapitulo = new javax.swing.JLabel();
+        btnActividades = new javax.swing.JButton();
+        btnMenu = new javax.swing.JButton();
+        lblImagen = new javax.swing.JLabel();
+        lblObjetivo = new javax.swing.JLabel();
         jScrollPane1 = new javax.swing.JScrollPane();
-        jTextArea1 = new javax.swing.JTextArea();
+        txtContenido = new javax.swing.JTextArea();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setResizable(false);
         setSize(new java.awt.Dimension(700, 490));
         getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        jPanel1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
+        pnlBack.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        jLabel2.setFont(new java.awt.Font("Segoe UI", 1, 24)); // NOI18N
-        jLabel2.setText("Capitulo X : titulo del capitulo");
-        jPanel1.add(jLabel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(190, 30, -1, -1));
+        txtCapitulo.setFont(new java.awt.Font("Segoe UI", 1, 24)); // NOI18N
+        txtCapitulo.setText("Capitulo X : titulo del capitulo");
+        pnlBack.add(txtCapitulo, new org.netbeans.lib.awtextra.AbsoluteConstraints(190, 30, -1, -1));
 
-        jButton1.setText("Empezar Actividades");
-        jPanel1.add(jButton1, new org.netbeans.lib.awtextra.AbsoluteConstraints(530, 430, -1, 40));
+        btnActividades.setText("Empezar Actividades");
+        pnlBack.add(btnActividades, new org.netbeans.lib.awtextra.AbsoluteConstraints(270, 420, -1, 40));
 
-        jButton2.setText("Atrás");
-        jPanel1.add(jButton2, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 430, 120, 40));
+        btnMenu.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        btnMenu.setText("<");
+        btnMenu.addActionListener(this::btnMenuActionPerformed);
+        pnlBack.add(btnMenu, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 20, 55, 40));
 
-        jButton3.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
-        jButton3.setText("<");
-        jButton3.addActionListener(this::jButton3ActionPerformed);
-        jPanel1.add(jButton3, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 20, 55, 40));
+        lblImagen.setText("Imagen");
+        pnlBack.add(lblImagen, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 150, 232, 198));
 
-        jLabel1.setText("Imagen");
-        jPanel1.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 150, 232, 198));
+        lblObjetivo.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        lblObjetivo.setText("Objetivo :");
+        pnlBack.add(lblObjetivo, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 130, 185, -1));
 
-        jLabel3.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
-        jLabel3.setText("Objetivo :");
-        jPanel1.add(jLabel3, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 130, 185, -1));
+        txtContenido.setColumns(20);
+        txtContenido.setRows(5);
+        jScrollPane1.setViewportView(txtContenido);
 
-        jTextArea1.setColumns(20);
-        jTextArea1.setRows(5);
-        jScrollPane1.setViewportView(jTextArea1);
+        pnlBack.add(jScrollPane1, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 160, 390, 176));
 
-        jPanel1.add(jScrollPane1, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 160, 390, 176));
-
-        getContentPane().add(jPanel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 700, 490));
+        getContentPane().add(pnlBack, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 700, 490));
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
-    private void jButton3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton3ActionPerformed
+    private void btnMenuActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnMenuActionPerformed
         // TODO add your handling code here:
-    }//GEN-LAST:event_jButton3ActionPerformed
+    }//GEN-LAST:event_btnMenuActionPerformed
 
     /**
      * @param args the command line arguments
@@ -108,14 +104,13 @@ public class VentanaLectura extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JButton jButton1;
-    private javax.swing.JButton jButton2;
-    private javax.swing.JButton jButton3;
-    private javax.swing.JLabel jLabel1;
-    private javax.swing.JLabel jLabel2;
-    private javax.swing.JLabel jLabel3;
-    private javax.swing.JPanel jPanel1;
+    private javax.swing.JButton btnActividades;
+    private javax.swing.JButton btnMenu;
     private javax.swing.JScrollPane jScrollPane1;
-    private javax.swing.JTextArea jTextArea1;
+    private javax.swing.JLabel lblImagen;
+    private javax.swing.JLabel lblObjetivo;
+    private javax.swing.JPanel pnlBack;
+    private javax.swing.JLabel txtCapitulo;
+    private javax.swing.JTextArea txtContenido;
     // End of variables declaration//GEN-END:variables
 }

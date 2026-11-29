@@ -29,58 +29,62 @@ public class VentanaPrincipal extends javax.swing.JFrame {
     private void initComponents() {
 
         ventanaPrincipal1 = new vista.VentanaPrincipal();
-        jPanel2 = new javax.swing.JPanel();
-        jLabel1 = new javax.swing.JLabel();
+        pnlBack = new javax.swing.JPanel();
+        lblTitulo = new javax.swing.JLabel();
         jScrollPane1 = new javax.swing.JScrollPane();
-        jTextArea1 = new javax.swing.JTextArea();
-        jLabel2 = new javax.swing.JLabel();
-        jButton1 = new javax.swing.JButton();
-        jButton2 = new javax.swing.JButton();
-        jButton3 = new javax.swing.JButton();
-        jButton4 = new javax.swing.JButton();
-        jButton5 = new javax.swing.JButton();
-        jButton6 = new javax.swing.JButton();
+        txtDescripcion = new javax.swing.JTextArea();
+        lblSubtitulo = new javax.swing.JLabel();
+        btnCapitulo3 = new javax.swing.JButton();
+        btnCapitulo1 = new javax.swing.JButton();
+        btnCapitulo2 = new javax.swing.JButton();
+        btnCapitulo4 = new javax.swing.JButton();
+        btnVerResultados = new javax.swing.JButton();
+        btnSalir = new javax.swing.JButton();
+        jLabel1 = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setSize(new java.awt.Dimension(700, 490));
         getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        jPanel2.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
+        pnlBack.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        jLabel1.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
-        jLabel1.setText("BioDiver CR");
-        jPanel2.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(290, 20, -1, 39));
+        lblTitulo.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        lblTitulo.setText("BioDiver CR");
+        pnlBack.add(lblTitulo, new org.netbeans.lib.awtextra.AbsoluteConstraints(290, 20, -1, 39));
 
-        jTextArea1.setColumns(20);
-        jTextArea1.setRows(5);
-        jTextArea1.setText(" Descripcion del libro ");
-        jScrollPane1.setViewportView(jTextArea1);
+        txtDescripcion.setColumns(20);
+        txtDescripcion.setRows(5);
+        txtDescripcion.setText(" Descripcion del libro ");
+        jScrollPane1.setViewportView(txtDescripcion);
 
-        jPanel2.add(jScrollPane1, new org.netbeans.lib.awtextra.AbsoluteConstraints(90, 70, 478, -1));
+        pnlBack.add(jScrollPane1, new org.netbeans.lib.awtextra.AbsoluteConstraints(110, 70, 478, -1));
 
-        jLabel2.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
-        jLabel2.setText("Elige un capitulo");
-        jPanel2.add(jLabel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 180, -1, -1));
+        lblSubtitulo.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        lblSubtitulo.setText("Elige un capitulo");
+        pnlBack.add(lblSubtitulo, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 180, -1, -1));
 
-        jButton1.setText("Capitulo 1");
-        jPanel2.add(jButton1, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 240, 140, 81));
+        btnCapitulo3.setText("Capitulo 1");
+        pnlBack.add(btnCapitulo3, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 240, 140, 81));
 
-        jButton2.setText("Capitulo 1");
-        jPanel2.add(jButton2, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 240, 140, 81));
+        btnCapitulo1.setText("Capitulo 1");
+        pnlBack.add(btnCapitulo1, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 240, 140, 81));
 
-        jButton3.setText("Capitulo 1");
-        jPanel2.add(jButton3, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 240, 140, 81));
+        btnCapitulo2.setText("Capitulo 1");
+        pnlBack.add(btnCapitulo2, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 240, 140, 81));
 
-        jButton4.setText("Capitulo 1");
-        jPanel2.add(jButton4, new org.netbeans.lib.awtextra.AbsoluteConstraints(500, 240, 140, 81));
+        btnCapitulo4.setText("Capitulo 1");
+        pnlBack.add(btnCapitulo4, new org.netbeans.lib.awtextra.AbsoluteConstraints(500, 240, 140, 81));
 
-        jButton5.setText("Ver Resultados");
-        jPanel2.add(jButton5, new org.netbeans.lib.awtextra.AbsoluteConstraints(200, 350, 124, 41));
+        btnVerResultados.setText("Ver Resultados");
+        pnlBack.add(btnVerResultados, new org.netbeans.lib.awtextra.AbsoluteConstraints(200, 350, 124, 41));
 
-        jButton6.setText("Salir");
-        jPanel2.add(jButton6, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 350, 124, 41));
+        btnSalir.setText("Salir");
+        pnlBack.add(btnSalir, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 350, 124, 41));
 
-        getContentPane().add(jPanel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 700, 490));
+        jLabel1.setText("jLabel1");
+        pnlBack.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(260, 90, -1, -1));
+
+        getContentPane().add(pnlBack, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 700, 490));
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
@@ -111,17 +115,18 @@ public class VentanaPrincipal extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JButton jButton1;
-    private javax.swing.JButton jButton2;
-    private javax.swing.JButton jButton3;
-    private javax.swing.JButton jButton4;
-    private javax.swing.JButton jButton5;
-    private javax.swing.JButton jButton6;
+    private javax.swing.JButton btnCapitulo1;
+    private javax.swing.JButton btnCapitulo2;
+    private javax.swing.JButton btnCapitulo3;
+    private javax.swing.JButton btnCapitulo4;
+    private javax.swing.JButton btnSalir;
+    private javax.swing.JButton btnVerResultados;
     private javax.swing.JLabel jLabel1;
-    private javax.swing.JLabel jLabel2;
-    private javax.swing.JPanel jPanel2;
     private javax.swing.JScrollPane jScrollPane1;
-    private javax.swing.JTextArea jTextArea1;
+    private javax.swing.JLabel lblSubtitulo;
+    private javax.swing.JLabel lblTitulo;
+    private javax.swing.JPanel pnlBack;
+    private javax.swing.JTextArea txtDescripcion;
     private vista.VentanaPrincipal ventanaPrincipal1;
     // End of variables declaration//GEN-END:variables
 }

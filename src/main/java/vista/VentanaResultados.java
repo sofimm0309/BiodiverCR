@@ -28,22 +28,50 @@ public class VentanaResultados extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
+        pnlBack = new javax.swing.JPanel();
+        btnNuevoIntento = new javax.swing.JButton();
+        btnMenu = new javax.swing.JButton();
+        lblResultados = new javax.swing.JLabel();
+        jScrollPane1 = new javax.swing.JScrollPane();
+        txtResultados = new javax.swing.JTextArea();
+
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
-        setPreferredSize(new java.awt.Dimension(1100, 700));
+        setPreferredSize(new java.awt.Dimension(700, 490));
         setSize(new java.awt.Dimension(1100, 700));
+
+        pnlBack.setMaximumSize(new java.awt.Dimension(700, 490));
+        pnlBack.setMinimumSize(new java.awt.Dimension(700, 490));
+        pnlBack.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
+
+        btnNuevoIntento.setText("Intentar de nuevo");
+        pnlBack.add(btnNuevoIntento, new org.netbeans.lib.awtextra.AbsoluteConstraints(460, 430, 140, 40));
+
+        btnMenu.setText("Volver al Menú");
+        pnlBack.add(btnMenu, new org.netbeans.lib.awtextra.AbsoluteConstraints(150, 430, 140, 40));
+
+        lblResultados.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        lblResultados.setText("RESULTADOS");
+        pnlBack.add(lblResultados, new org.netbeans.lib.awtextra.AbsoluteConstraints(310, 30, -1, -1));
+
+        txtResultados.setColumns(20);
+        txtResultados.setRows(5);
+        txtResultados.setText("Resultados");
+        jScrollPane1.setViewportView(txtResultados);
+
+        pnlBack.add(jScrollPane1, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 80, 630, 300));
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 700, Short.MAX_VALUE)
+            .addComponent(pnlBack, javax.swing.GroupLayout.PREFERRED_SIZE, 700, javax.swing.GroupLayout.PREFERRED_SIZE)
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 405, Short.MAX_VALUE)
+            .addComponent(pnlBack, javax.swing.GroupLayout.PREFERRED_SIZE, 490, javax.swing.GroupLayout.PREFERRED_SIZE)
         );
 
-        pack();
+        setBounds(0, 0, 730, 538);
     }// </editor-fold>//GEN-END:initComponents
 
     /**
@@ -72,5 +100,11 @@ public class VentanaResultados extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton btnMenu;
+    private javax.swing.JButton btnNuevoIntento;
+    private javax.swing.JScrollPane jScrollPane1;
+    private javax.swing.JLabel lblResultados;
+    private javax.swing.JPanel pnlBack;
+    private javax.swing.JTextArea txtResultados;
     // End of variables declaration//GEN-END:variables
 }

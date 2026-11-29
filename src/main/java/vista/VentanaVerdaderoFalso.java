@@ -28,80 +28,80 @@ public class VentanaVerdaderoFalso extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-        jPanel1 = new javax.swing.JPanel();
-        jButton3 = new javax.swing.JButton();
-        jProgressBar1 = new javax.swing.JProgressBar();
-        jLabel1 = new javax.swing.JLabel();
-        jLabel2 = new javax.swing.JLabel();
-        jButton4 = new javax.swing.JButton();
-        jButton5 = new javax.swing.JButton();
-        jLabel6 = new javax.swing.JLabel();
-        jButton2 = new javax.swing.JButton();
-        jButton1 = new javax.swing.JButton();
-        jPanel2 = new javax.swing.JPanel();
-        jLabel3 = new javax.swing.JLabel();
-        jLabel4 = new javax.swing.JLabel();
-        jLabel5 = new javax.swing.JLabel();
+        pnlBack = new javax.swing.JPanel();
+        btnMenu = new javax.swing.JButton();
+        pgbBarra = new javax.swing.JProgressBar();
+        lblActividad = new javax.swing.JLabel();
+        lblEnunciado = new javax.swing.JLabel();
+        btnVerdadero = new javax.swing.JButton();
+        btnFalso = new javax.swing.JButton();
+        lblTiempo = new javax.swing.JLabel();
+        btnAtras = new javax.swing.JButton();
+        btnSiguiente = new javax.swing.JButton();
+        pnlRetroAlimentacion = new javax.swing.JPanel();
+        lblResultado = new javax.swing.JLabel();
+        lblPuntos = new javax.swing.JLabel();
+        lblRetroAlimentacion = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setResizable(false);
         setSize(new java.awt.Dimension(700, 490));
         getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        jPanel1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
+        pnlBack.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        jButton3.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
-        jButton3.setText("<");
-        jButton3.addActionListener(this::jButton3ActionPerformed);
-        jPanel1.add(jButton3, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 20, 55, 40));
-        jPanel1.add(jProgressBar1, new org.netbeans.lib.awtextra.AbsoluteConstraints(46, 74, 620, 20));
+        btnMenu.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        btnMenu.setText("<");
+        btnMenu.addActionListener(this::btnMenuActionPerformed);
+        pnlBack.add(btnMenu, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 20, 55, 40));
+        pnlBack.add(pgbBarra, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 80, 620, 20));
 
-        jLabel1.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
-        jLabel1.setText("Actividad : 2 de 3");
-        jPanel1.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 27, -1, -1));
+        lblActividad.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        lblActividad.setText("Actividad : 2 de 3");
+        pnlBack.add(lblActividad, new org.netbeans.lib.awtextra.AbsoluteConstraints(300, 30, -1, -1));
 
-        jLabel2.setBackground(new java.awt.Color(204, 204, 204));
-        jLabel2.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
-        jLabel2.setText("Enunciado");
-        jPanel1.add(jLabel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(150, 110, 420, 80));
+        lblEnunciado.setBackground(new java.awt.Color(204, 204, 204));
+        lblEnunciado.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        lblEnunciado.setText("Enunciado");
+        pnlBack.add(lblEnunciado, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 120, 420, 80));
 
-        jButton4.setText("Verdadero");
-        jPanel1.add(jButton4, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 200, 230, 90));
+        btnVerdadero.setText("Verdadero");
+        pnlBack.add(btnVerdadero, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 210, 230, 90));
 
-        jButton5.setText("Falso");
-        jPanel1.add(jButton5, new org.netbeans.lib.awtextra.AbsoluteConstraints(370, 200, 230, 90));
+        btnFalso.setText("Falso");
+        pnlBack.add(btnFalso, new org.netbeans.lib.awtextra.AbsoluteConstraints(370, 210, 230, 90));
 
-        jLabel6.setText("Tiempo  00:30");
-        jPanel1.add(jLabel6, new org.netbeans.lib.awtextra.AbsoluteConstraints(570, 10, 90, 40));
+        lblTiempo.setText("Tiempo  00:30");
+        pnlBack.add(lblTiempo, new org.netbeans.lib.awtextra.AbsoluteConstraints(590, 10, 90, 40));
 
-        jButton2.setText("Atrás");
-        jPanel1.add(jButton2, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 430, 120, 40));
+        btnAtras.setText("Atrás");
+        pnlBack.add(btnAtras, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 430, 120, 40));
 
-        jButton1.setText("Siguiente");
-        jPanel1.add(jButton1, new org.netbeans.lib.awtextra.AbsoluteConstraints(550, 430, 110, 40));
+        btnSiguiente.setText("Siguiente");
+        pnlBack.add(btnSiguiente, new org.netbeans.lib.awtextra.AbsoluteConstraints(570, 430, 110, 40));
 
-        jPanel2.setBackground(new java.awt.Color(204, 204, 204));
-        jPanel2.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
+        pnlRetroAlimentacion.setBackground(new java.awt.Color(204, 204, 204));
+        pnlRetroAlimentacion.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        jLabel3.setText("Resultado : ");
-        jPanel2.add(jLabel3, new org.netbeans.lib.awtextra.AbsoluteConstraints(19, 6, -1, -1));
+        lblResultado.setText("Resultado : ");
+        pnlRetroAlimentacion.add(lblResultado, new org.netbeans.lib.awtextra.AbsoluteConstraints(19, 6, -1, -1));
 
-        jLabel4.setText("puntos :");
-        jPanel2.add(jLabel4, new org.netbeans.lib.awtextra.AbsoluteConstraints(115, 6, 51, -1));
+        lblPuntos.setText("puntos :");
+        pnlRetroAlimentacion.add(lblPuntos, new org.netbeans.lib.awtextra.AbsoluteConstraints(115, 6, 51, -1));
 
-        jLabel5.setText("Retroalimentacion");
-        jPanel2.add(jLabel5, new org.netbeans.lib.awtextra.AbsoluteConstraints(19, 28, 133, -1));
+        lblRetroAlimentacion.setText("Retroalimentacion");
+        pnlRetroAlimentacion.add(lblRetroAlimentacion, new org.netbeans.lib.awtextra.AbsoluteConstraints(19, 28, 133, -1));
 
-        jPanel1.add(jPanel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(160, 330, 370, 90));
+        pnlBack.add(pnlRetroAlimentacion, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 340, 370, 90));
 
-        getContentPane().add(jPanel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 700, 490));
+        getContentPane().add(pnlBack, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 700, 490));
 
-        pack();
+        setBounds(0, 0, 730, 538);
     }// </editor-fold>//GEN-END:initComponents
 
-    private void jButton3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton3ActionPerformed
+    private void btnMenuActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnMenuActionPerformed
         // TODO add your handling code here:
-    }//GEN-LAST:event_jButton3ActionPerformed
+    }//GEN-LAST:event_btnMenuActionPerformed
 
     /**
      * @param args the command line arguments
@@ -129,19 +129,19 @@ public class VentanaVerdaderoFalso extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JButton jButton1;
-    private javax.swing.JButton jButton2;
-    private javax.swing.JButton jButton3;
-    private javax.swing.JButton jButton4;
-    private javax.swing.JButton jButton5;
-    private javax.swing.JLabel jLabel1;
-    private javax.swing.JLabel jLabel2;
-    private javax.swing.JLabel jLabel3;
-    private javax.swing.JLabel jLabel4;
-    private javax.swing.JLabel jLabel5;
-    private javax.swing.JLabel jLabel6;
-    private javax.swing.JPanel jPanel1;
-    private javax.swing.JPanel jPanel2;
-    private javax.swing.JProgressBar jProgressBar1;
+    private javax.swing.JButton btnAtras;
+    private javax.swing.JButton btnFalso;
+    private javax.swing.JButton btnMenu;
+    private javax.swing.JButton btnSiguiente;
+    private javax.swing.JButton btnVerdadero;
+    private javax.swing.JLabel lblActividad;
+    private javax.swing.JLabel lblEnunciado;
+    private javax.swing.JLabel lblPuntos;
+    private javax.swing.JLabel lblResultado;
+    private javax.swing.JLabel lblRetroAlimentacion;
+    private javax.swing.JLabel lblTiempo;
+    private javax.swing.JProgressBar pgbBarra;
+    private javax.swing.JPanel pnlBack;
+    private javax.swing.JPanel pnlRetroAlimentacion;
     // End of variables declaration//GEN-END:variables
 }

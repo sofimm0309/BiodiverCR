@@ -28,23 +28,108 @@ public class VentanaPareo extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
+        pnlBack = new javax.swing.JPanel();
+        btnMenu = new javax.swing.JButton();
+        pgbBarra = new javax.swing.JProgressBar();
+        lblActividad = new javax.swing.JLabel();
+        lblTiempo = new javax.swing.JLabel();
+        btnAtras = new javax.swing.JButton();
+        lblUnirPareja = new javax.swing.JLabel();
+        btnSiguiente = new javax.swing.JButton();
+        pnlRetroAlimentacion = new javax.swing.JPanel();
+        lblResultados = new javax.swing.JLabel();
+        lblPuntos = new javax.swing.JLabel();
+        lblRetroAlimentacion = new javax.swing.JLabel();
+        btnIzq2 = new javax.swing.JButton();
+        btnIzq1 = new javax.swing.JButton();
+        btnDer1 = new javax.swing.JButton();
+        btnIzq3 = new javax.swing.JButton();
+        BtnDer3 = new javax.swing.JButton();
+        btnDer2 = new javax.swing.JButton();
+        lblPares = new javax.swing.JLabel();
+
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setResizable(false);
         setSize(new java.awt.Dimension(700, 490));
+        getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
-        getContentPane().setLayout(layout);
-        layout.setHorizontalGroup(
-            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 700, Short.MAX_VALUE)
-        );
-        layout.setVerticalGroup(
-            layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 490, Short.MAX_VALUE)
-        );
+        pnlBack.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
+        getContentPane().add(pnlBack, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, -1, -1));
 
-        pack();
+        btnMenu.setFont(new java.awt.Font("Segoe UI", 1, 10)); // NOI18N
+        btnMenu.setText("Menú");
+        btnMenu.addActionListener(this::btnMenuActionPerformed);
+        getContentPane().add(btnMenu, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 20, 70, 40));
+        getContentPane().add(pgbBarra, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 80, 620, 20));
+
+        lblActividad.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        lblActividad.setText("Actividad : 2 de 3");
+        getContentPane().add(lblActividad, new org.netbeans.lib.awtextra.AbsoluteConstraints(300, 30, -1, -1));
+
+        lblTiempo.setText("Tiempo  00:30");
+        getContentPane().add(lblTiempo, new org.netbeans.lib.awtextra.AbsoluteConstraints(590, 10, 90, 40));
+
+        btnAtras.setText("Atrás");
+        getContentPane().add(btnAtras, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 430, 120, 40));
+
+        lblUnirPareja.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        lblUnirPareja.setText("Une cada Pareja ");
+        getContentPane().add(lblUnirPareja, new org.netbeans.lib.awtextra.AbsoluteConstraints(300, 110, -1, -1));
+
+        btnSiguiente.setText("Siguiente");
+        getContentPane().add(btnSiguiente, new org.netbeans.lib.awtextra.AbsoluteConstraints(570, 430, 110, 40));
+
+        pnlRetroAlimentacion.setBackground(new java.awt.Color(204, 204, 204));
+        pnlRetroAlimentacion.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
+
+        lblResultados.setText("2 de 3 Pares");
+        pnlRetroAlimentacion.add(lblResultados, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 10, -1, -1));
+
+        lblPuntos.setText("puntos :");
+        pnlRetroAlimentacion.add(lblPuntos, new org.netbeans.lib.awtextra.AbsoluteConstraints(120, 10, 51, -1));
+
+        lblRetroAlimentacion.setText("Retroalimentacion");
+        pnlRetroAlimentacion.add(lblRetroAlimentacion, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 40, 133, -1));
+
+        getContentPane().add(pnlRetroAlimentacion, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 380, 370, 70));
+
+        btnIzq2.setText("2");
+        getContentPane().add(btnIzq2, new org.netbeans.lib.awtextra.AbsoluteConstraints(200, 210, 110, 40));
+
+        btnIzq1.setText("1");
+        getContentPane().add(btnIzq1, new org.netbeans.lib.awtextra.AbsoluteConstraints(200, 150, 110, 40));
+
+        btnDer1.setText("1");
+        getContentPane().add(btnDer1, new org.netbeans.lib.awtextra.AbsoluteConstraints(390, 150, 110, 40));
+
+        btnIzq3.setText("3");
+        btnIzq3.addActionListener(this::btnIzq3ActionPerformed);
+        getContentPane().add(btnIzq3, new org.netbeans.lib.awtextra.AbsoluteConstraints(200, 270, 110, 40));
+
+        BtnDer3.setText("3");
+        BtnDer3.addActionListener(this::BtnDer3ActionPerformed);
+        getContentPane().add(BtnDer3, new org.netbeans.lib.awtextra.AbsoluteConstraints(390, 270, 110, 40));
+
+        btnDer2.setText("2");
+        getContentPane().add(btnDer2, new org.netbeans.lib.awtextra.AbsoluteConstraints(390, 210, 110, 40));
+
+        lblPares.setText("Pares formados: 1 con 2 / 2 con 3 / 3 con 1");
+        getContentPane().add(lblPares, new org.netbeans.lib.awtextra.AbsoluteConstraints(230, 330, 290, 30));
+
+        setBounds(0, 0, 730, 538);
     }// </editor-fold>//GEN-END:initComponents
+
+    private void btnMenuActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnMenuActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnMenuActionPerformed
+
+    private void BtnDer3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_BtnDer3ActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_BtnDer3ActionPerformed
+
+    private void btnIzq3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnIzq3ActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnIzq3ActionPerformed
 
     /**
      * @param args the command line arguments
@@ -72,5 +157,24 @@ public class VentanaPareo extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton BtnDer3;
+    private javax.swing.JButton btnAtras;
+    private javax.swing.JButton btnDer1;
+    private javax.swing.JButton btnDer2;
+    private javax.swing.JButton btnIzq1;
+    private javax.swing.JButton btnIzq2;
+    private javax.swing.JButton btnIzq3;
+    private javax.swing.JButton btnMenu;
+    private javax.swing.JButton btnSiguiente;
+    private javax.swing.JLabel lblActividad;
+    private javax.swing.JLabel lblPares;
+    private javax.swing.JLabel lblPuntos;
+    private javax.swing.JLabel lblResultados;
+    private javax.swing.JLabel lblRetroAlimentacion;
+    private javax.swing.JLabel lblTiempo;
+    private javax.swing.JLabel lblUnirPareja;
+    private javax.swing.JProgressBar pgbBarra;
+    private javax.swing.JPanel pnlBack;
+    private javax.swing.JPanel pnlRetroAlimentacion;
     // End of variables declaration//GEN-END:variables
 }
