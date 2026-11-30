@@ -36,8 +36,10 @@ public class VentanaPrincipal extends javax.swing.JFrame {
         btnSalir.addActionListener(listener);
     }
 
-    public void mostrarDescripcion(String descripcion) {
-        txtDescripcion.setText(descripcion);
+    public void mostrarDescripcion(String linea1, String linea2, String linea3) {
+        lblDescripcion1.setText(linea1);
+        lblDescripcion2.setText(linea2);
+        lblDescripcion3.setText(linea3);
     }
 
     public void mostrarCapitulos(String capitulo1, String capitulo2, String capitulo3, String capitulo4) {
@@ -58,16 +60,17 @@ public class VentanaPrincipal extends javax.swing.JFrame {
 
         pnlBack = new javax.swing.JPanel();
         lblTitulo = new javax.swing.JLabel();
-        jScrollPane1 = new javax.swing.JScrollPane();
-        txtDescripcion = new javax.swing.JTextArea();
         lblSubtitulo = new javax.swing.JLabel();
         btnCapitulo3 = new javax.swing.JButton();
         btnCapitulo1 = new javax.swing.JButton();
         btnCapitulo2 = new javax.swing.JButton();
         btnCapitulo4 = new javax.swing.JButton();
+        lblDescripcion2 = new javax.swing.JLabel();
+        lblDescripcion3 = new javax.swing.JLabel();
+        lblDescripcion1 = new javax.swing.JLabel();
         btnVerResultados = new javax.swing.JButton();
         btnSalir = new javax.swing.JButton();
-        jLabel1 = new javax.swing.JLabel();
+        lblFondo = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setSize(new java.awt.Dimension(700, 490));
@@ -76,31 +79,51 @@ public class VentanaPrincipal extends javax.swing.JFrame {
         pnlBack.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         lblTitulo.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        lblTitulo.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/BioDiverCR_150x50.png"))); // NOI18N
         lblTitulo.setText("BioDiver CR");
-        pnlBack.add(lblTitulo, new org.netbeans.lib.awtextra.AbsoluteConstraints(290, 20, -1, 39));
+        pnlBack.add(lblTitulo, new org.netbeans.lib.awtextra.AbsoluteConstraints(272, 20, 150, 50));
 
-        txtDescripcion.setColumns(20);
-        txtDescripcion.setRows(5);
-        txtDescripcion.setText(" Descripcion del libro ");
-        jScrollPane1.setViewportView(txtDescripcion);
-
-        pnlBack.add(jScrollPane1, new org.netbeans.lib.awtextra.AbsoluteConstraints(110, 70, 478, -1));
-
-        lblSubtitulo.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        lblSubtitulo.setFont(new java.awt.Font("Segoe UI Emoji", 1, 14)); // NOI18N
+        lblSubtitulo.setForeground(new java.awt.Color(255, 255, 255));
         lblSubtitulo.setText("Elige un capitulo");
-        pnlBack.add(lblSubtitulo, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 180, -1, -1));
+        pnlBack.add(lblSubtitulo, new org.netbeans.lib.awtextra.AbsoluteConstraints(290, 180, -1, -1));
 
+        btnCapitulo3.setFont(new java.awt.Font("Segoe UI Historic", 1, 10)); // NOI18N
         btnCapitulo3.setText("Capitulo 1");
         pnlBack.add(btnCapitulo3, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 240, 140, 81));
 
+        btnCapitulo1.setBackground(new java.awt.Color(115, 62, 34));
+        btnCapitulo1.setFont(new java.awt.Font("Segoe UI Historic", 1, 10)); // NOI18N
+        btnCapitulo1.setForeground(new java.awt.Color(252, 245, 228));
         btnCapitulo1.setText("Capitulo 1");
+        btnCapitulo1.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
         pnlBack.add(btnCapitulo1, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 240, 140, 81));
 
+        btnCapitulo2.setFont(new java.awt.Font("Segoe UI Historic", 1, 10)); // NOI18N
         btnCapitulo2.setText("Capitulo 1");
         pnlBack.add(btnCapitulo2, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 240, 140, 81));
 
+        btnCapitulo4.setFont(new java.awt.Font("Segoe UI Historic", 1, 10)); // NOI18N
         btnCapitulo4.setText("Capitulo 1");
         pnlBack.add(btnCapitulo4, new org.netbeans.lib.awtextra.AbsoluteConstraints(500, 240, 140, 81));
+
+        lblDescripcion2.setFont(new java.awt.Font("Segoe UI Emoji", 1, 14)); // NOI18N
+        lblDescripcion2.setForeground(new java.awt.Color(0, 41, 58));
+        lblDescripcion2.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        lblDescripcion2.setText("Descipcion");
+        pnlBack.add(lblDescripcion2, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 110, 330, -1));
+
+        lblDescripcion3.setFont(new java.awt.Font("Segoe UI Emoji", 1, 14)); // NOI18N
+        lblDescripcion3.setForeground(new java.awt.Color(0, 41, 58));
+        lblDescripcion3.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        lblDescripcion3.setText("Descripcion");
+        pnlBack.add(lblDescripcion3, new org.netbeans.lib.awtextra.AbsoluteConstraints(190, 130, 310, -1));
+
+        lblDescripcion1.setFont(new java.awt.Font("Segoe UI Emoji", 1, 14)); // NOI18N
+        lblDescripcion1.setForeground(new java.awt.Color(0, 41, 58));
+        lblDescripcion1.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        lblDescripcion1.setText("Descripcion");
+        pnlBack.add(lblDescripcion1, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 90, 330, -1));
 
         btnVerResultados.setText("Ver Resultados");
         pnlBack.add(btnVerResultados, new org.netbeans.lib.awtextra.AbsoluteConstraints(200, 350, 124, 41));
@@ -108,8 +131,8 @@ public class VentanaPrincipal extends javax.swing.JFrame {
         btnSalir.setText("Salir");
         pnlBack.add(btnSalir, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 350, 124, 41));
 
-        jLabel1.setText("jLabel1");
-        pnlBack.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(260, 90, -1, -1));
+        lblFondo.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/fondo 1.gif"))); // NOI18N
+        pnlBack.add(lblFondo, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 700, 490));
 
         getContentPane().add(pnlBack, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 700, 490));
 
@@ -130,11 +153,12 @@ public class VentanaPrincipal extends javax.swing.JFrame {
     private javax.swing.JButton btnCapitulo4;
     private javax.swing.JButton btnSalir;
     private javax.swing.JButton btnVerResultados;
-    private javax.swing.JLabel jLabel1;
-    private javax.swing.JScrollPane jScrollPane1;
+    private javax.swing.JLabel lblDescripcion1;
+    private javax.swing.JLabel lblDescripcion2;
+    private javax.swing.JLabel lblDescripcion3;
+    private javax.swing.JLabel lblFondo;
     private javax.swing.JLabel lblSubtitulo;
     private javax.swing.JLabel lblTitulo;
     private javax.swing.JPanel pnlBack;
-    private javax.swing.JTextArea txtDescripcion;
     // End of variables declaration//GEN-END:variables
 }

@@ -47,9 +47,9 @@ public class ControladorLibro implements ActionListener {
         menu.ventanaPrincipalListener(this);
         confirmacionMenu = new VentanaConfirmarMenu();
         confirmacionMenu.ventanaConfirmarMenuListener(this);
-        menu.mostrarDescripcion("Explora la biodiversidad del Pacifico costarricense.\n"
-                + "Lee y juega para descubrir sus bosques, manglares, \n"
-                + "playas e islas.");
+        menu.mostrarDescripcion("Explora la biodiversidad del Pacífico costarricense.",
+                "Lee y juega para descubrir sus bosques, manglares,",
+                "playas e islas.");
         menu.mostrarCapitulos(libro.getCapitulo(0).getTitulo(), libro.getCapitulo(1).getTitulo(),
                 libro.getCapitulo(2).getTitulo(), libro.getCapitulo(3).getTitulo());
     }
