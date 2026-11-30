@@ -56,7 +56,6 @@ public class VentanaPrincipal extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-        ventanaPrincipal1 = new vista.VentanaPrincipal();
         pnlBack = new javax.swing.JPanel();
         lblTitulo = new javax.swing.JLabel();
         jScrollPane1 = new javax.swing.JScrollPane();
@@ -137,6 +136,5 @@ public class VentanaPrincipal extends javax.swing.JFrame {
     private javax.swing.JLabel lblTitulo;
     private javax.swing.JPanel pnlBack;
     private javax.swing.JTextArea txtDescripcion;
-    private vista.VentanaPrincipal ventanaPrincipal1;
     // End of variables declaration//GEN-END:variables
 }
