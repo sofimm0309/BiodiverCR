@@ -32,35 +32,39 @@ public class ActividadPareo extends Actividad {
         return derecha;
     }
 
-    public int[] getParesCorrectos() {
-        return paresCorrectos;
-    }
-
     @Override
     public int evaluar(String respuesta) {
 
         int aciertos = 0;
         int puntajeObtenido = 0;
 
-        if (isRespondida() == false) {
+        if (!isRespondida() && respuesta != null) {
 
-            String[] respuestas = respuesta.split(",");
+            String[] respuestas = respuesta.split(",", -1);
 
             if (respuestas.length != paresCorrectos.length) {
                 return getPuntaje();
             }
 
-            for (int i = 0; i < paresCorrectos.length; i++) {
+            boolean[] usados = new boolean[derecha.length];
 
-                int indice = Integer.parseInt(respuestas[i]);
+            try {
 
-                if (indice < 0 || indice >= derecha.length) {
-                    return getPuntaje();
+                for (int i = 0; i < paresCorrectos.length; i++) {
+
+                    int indice = Integer.parseInt(respuestas[i]);
+
+                    if (indice < 0 || indice >= derecha.length || usados[indice]) {
+                        return getPuntaje();
+                    }
+                    usados[indice] = true;
+
+                    if (indice == paresCorrectos[i]) {
+                        aciertos++;
+                    }
                 }
-
-                if (indice == paresCorrectos[i]) {
-                    aciertos = aciertos + 1;
-                }
+            } catch (NumberFormatException e) {
+                return getPuntaje();
             }
 
             puntajeObtenido = (aciertos * getPuntajeMax())
@@ -70,6 +74,7 @@ public class ActividadPareo extends Actividad {
         }
 
         return getPuntaje();
+
     }
 
     @Override
@@ -93,9 +98,7 @@ public class ActividadPareo extends Actividad {
         }
 
         if (isRespondida() == true) {
-            mensaje = mensaje + "\nPuntaje: " + getPuntaje()
-                    + "/" + getPuntajeMax()
-                    + "\n" + getExplicacion();
+            mensaje = mensaje + "\n" + getExplicacion();
         }
 
         return mensaje;

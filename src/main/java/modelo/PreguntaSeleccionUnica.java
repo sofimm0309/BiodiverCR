@@ -26,19 +26,19 @@ public class PreguntaSeleccionUnica extends Actividad {
         return opciones;
     }
 
-    public int getIndiceCorrecto() {
-        return indiceCorrecto;
-    }
-
     @Override
     public int evaluar(String respuesta) {
 
-        if (isRespondida() == false) {
-
-            if (opciones[indiceCorrecto].equals(respuesta)) {
-                registrarRespuesta(getPuntajeMax());
-            } else {
-                registrarRespuesta(0);
+        if (!isRespondida()) {
+            for (int i = 0; i < opciones.length; i++) {
+                if (opciones[i].equals(respuesta)) {
+                    int puntos = 0;
+                    if (i == indiceCorrecto) {
+                        puntos = getPuntajeMax();
+                    }
+                    registrarRespuesta(puntos);
+                    break;
+                }
             }
         }
 
@@ -58,10 +58,10 @@ public class PreguntaSeleccionUnica extends Actividad {
         if (isRespondida() == false) {
             mensaje = "Debes responder la pregunta.";
         } else if (esCorrecta() == true) {
-            mensaje = "¡Respuesta correcta! " + getExplicacion();
+            mensaje = "¡Respuesta correcta!\n " + getExplicacion();
         } else {
-            mensaje = "Respuesta incorrecta. La respuesta correcta es: "
-                    + opciones[indiceCorrecto] + "\n" + getExplicacion();
+            mensaje = "Respuesta incorrecta.\nLa respuesta correcta es "
+                    + opciones[indiceCorrecto] + ".\n" + getExplicacion();
         }
 
         return mensaje;

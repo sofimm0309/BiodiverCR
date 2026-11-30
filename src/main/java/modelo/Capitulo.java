@@ -10,17 +10,17 @@ package modelo;
  */
 import java.util.ArrayList;
 
-public class Capitulo implements Calificable {
+public class Capitulo extends Contenido implements Calificable {
 
     private String titulo;
-    private String texto;
+    private String objetivo;
     private String rutaImagen;
     private ArrayList<Actividad> actividades;
 
-    public Capitulo(String titulo, String texto, String rutaImagen) {
-
+    public Capitulo(String titulo, String objetivo, String texto, String rutaImagen) {
+        super(texto);
         this.titulo = titulo;
-        this.texto = texto;
+        this.objetivo = objetivo;
         this.rutaImagen = rutaImagen;
         actividades = new ArrayList<Actividad>();
     }
@@ -29,16 +29,16 @@ public class Capitulo implements Calificable {
         return titulo;
     }
 
-    public String getTexto() {
-        return texto;
+    public String getObjetivo() {
+        return objetivo;
     }
 
     public String getRutaImagen() {
         return rutaImagen;
     }
 
-    public ArrayList<Actividad> getActividades() {
-        return actividades;
+    public Actividad getActividad(int indice) {
+        return actividades.get(indice);
     }
 
     public void agregarActividad(Actividad actividad) {
@@ -113,28 +113,27 @@ public class Capitulo implements Calificable {
         return errores;
     }
 
-    public int getProgreso() {
-
-        int progreso = 0;
-
-        if (actividades.size() > 0) {
-            progreso = (getRespondidas() * 100)
-                    / actividades.size();
-        }
-
-        return progreso;
+    public int getCantidadPreguntas() {
+        return actividades.size();
     }
 
-    public double getPorcentaje() {
+    public int getEtapa(int indicePregunta) {
 
-        double porcentaje = 0;
+        int etapa = 0;
 
-        if (getPuntajeMax() > 0) {
-            porcentaje = (getPuntaje() * 100.0)
-                    / getPuntajeMax();
+        for (int i = 1; i <= indicePregunta; i++) {
+            if (!actividades.get(i).getTipo().equals(actividades.get(i - 1).getTipo())) {
+                etapa++;
+            }
         }
 
-        return porcentaje;
+        return etapa;
+    }
+
+    public boolean esUltimaDeEtapa(int indice) {
+
+        return indice == actividades.size() - 1
+                || !actividades.get(indice).getTipo().equals(actividades.get(indice + 1).getTipo());
     }
 
     public void reiniciar() {

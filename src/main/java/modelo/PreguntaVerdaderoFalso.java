@@ -15,18 +15,14 @@ public class PreguntaVerdaderoFalso extends Actividad {
         this.correcta = correcta;
     }
 
-    public boolean isCorrecta() {
-        return correcta;
-    }
-
     @Override
     public int evaluar(String respuesta) {
 
         boolean respuestaUsuario;
 
-        if (respuesta.equals("Verdadero")) {
+        if ("Verdadero".equals(respuesta)) {
             respuestaUsuario = true;
-        } else if (respuesta.equals("Falso")) {
+        } else if ("Falso".equals(respuesta)) {
             respuestaUsuario = false;
         } else {
             return getPuntaje();
@@ -57,9 +53,9 @@ public class PreguntaVerdaderoFalso extends Actividad {
         if (isRespondida() == false) {
             mensaje = "Debes responder la pregunta.";
         } else if (esCorrecta() == true) {
-            mensaje = "¡Respuesta correcta! " + getExplicacion();
+            mensaje = "¡Respuesta correcta!\n " + getExplicacion();
         } else {
-            mensaje = "Respuesta incorrecta. " + getExplicacion();
+            mensaje = "Respuesta incorrecta.\n " + getExplicacion();
         }
 
         return mensaje;

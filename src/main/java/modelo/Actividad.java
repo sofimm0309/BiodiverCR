@@ -8,9 +8,9 @@ package modelo;
  *
  * @author jimer
  */
-public abstract class Actividad implements Calificable {
+public abstract class Actividad extends Contenido implements Calificable {
 
-    private String enunciado;
+  
     private String explicacion;
     private int puntajeMax;
     private int tiempoLimite;
@@ -20,7 +20,7 @@ public abstract class Actividad implements Calificable {
     public Actividad(String enunciado, String explicacion,
             int puntajeMax, int tiempoLimite) {
 
-        this.enunciado = enunciado;
+        super(enunciado);
         this.explicacion = explicacion;
         this.puntajeMax = puntajeMax;
         this.tiempoLimite = tiempoLimite;
@@ -29,7 +29,7 @@ public abstract class Actividad implements Calificable {
     }
 
     public String getEnunciado() {
-        return enunciado;
+        return getTexto();
     }
 
     public String getExplicacion() {
