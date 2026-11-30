@@ -4,19 +4,56 @@
  */
 package vista;
 
+import java.awt.event.ActionListener;
+
 /**
  *
  * @author amand
  */
 public class VentanaResultados extends javax.swing.JFrame {
-    
-    
 
     /**
      * Creates new form VentanaResultados
      */
     public VentanaResultados() {
         initComponents();
+        initComponents();
+        setLocationRelativeTo(null);
+    }
+
+    public void ventanaResultadosListener(ActionListener listener) {
+        btnMenu.setActionCommand("MENU");
+        btnNuevoIntento.setActionCommand("REINTENTAR");
+
+        btnMenu.addActionListener(listener);
+        btnNuevoIntento.addActionListener(listener);
+    }
+
+    public void mostrarTitulo(String titulo) {
+        setTitle("BiodiverCR · " + titulo);
+        lblResultados.setText(titulo);
+    }
+
+    public void mostrarResultados(String resultados) {
+        txtResultados.setText(resultados);
+    }
+
+    public void mostrarBotonesConfirmacionReinicio() {
+        btnMenu.setText("Sí");
+        btnMenu.setActionCommand("CONFIRMAR_REINICIO");
+
+        btnNuevoIntento.setText("No");
+        btnNuevoIntento.setActionCommand("CANCELAR_REINICIO");
+    }
+
+    public void mostrarBarra(boolean visible) {
+        pgbBarra.setVisible(visible);
+        pnlIndicador.setVisible(visible);
+    }
+
+    public void mostrarProgreso(int etapas) {
+        int recorrido = pgbBarra.getBounds().width - indicadorPez.getBounds().width;
+        indicadorPez.setLocation(recorrido * etapas / 3, indicadorPez.getBounds().y);
     }
 
     /**
@@ -29,6 +66,9 @@ public class VentanaResultados extends javax.swing.JFrame {
     private void initComponents() {
 
         pnlBack = new javax.swing.JPanel();
+        pnlIndicador = new javax.swing.JPanel();
+        indicadorPez = new javax.swing.JLabel();
+        pgbBarra = new javax.swing.JProgressBar();
         btnNuevoIntento = new javax.swing.JButton();
         btnMenu = new javax.swing.JButton();
         lblResultados = new javax.swing.JLabel();
@@ -36,12 +76,25 @@ public class VentanaResultados extends javax.swing.JFrame {
         txtResultados = new javax.swing.JTextArea();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
-        setPreferredSize(new java.awt.Dimension(700, 490));
         setSize(new java.awt.Dimension(1100, 700));
 
         pnlBack.setMaximumSize(new java.awt.Dimension(700, 490));
         pnlBack.setMinimumSize(new java.awt.Dimension(700, 490));
         pnlBack.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
+
+        pnlIndicador.setOpaque(false);
+        pnlIndicador.setLayout(null);
+
+        indicadorPez.setBackground(new java.awt.Color(245, 174, 47));
+        indicadorPez.setOpaque(true);
+        pnlIndicador.add(indicadorPez);
+        indicadorPez.setBounds(0, 1, 18, 18);
+
+        pgbBarra.setForeground(new java.awt.Color(28, 114, 94));
+        pnlIndicador.add(pgbBarra);
+        pgbBarra.setBounds(0, 0, 600, 20);
+
+        pnlBack.add(pnlIndicador, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 70, 600, 20));
 
         btnNuevoIntento.setText("Intentar de nuevo");
         pnlBack.add(btnNuevoIntento, new org.netbeans.lib.awtextra.AbsoluteConstraints(460, 430, 140, 40));
@@ -58,7 +111,7 @@ public class VentanaResultados extends javax.swing.JFrame {
         txtResultados.setText("Resultados");
         jScrollPane1.setViewportView(txtResultados);
 
-        pnlBack.add(jScrollPane1, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 80, 630, 300));
+        pnlBack.add(jScrollPane1, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 110, 630, 300));
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
@@ -77,14 +130,16 @@ public class VentanaResultados extends javax.swing.JFrame {
     /**
      * @param args the command line arguments
      */
- 
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JButton btnMenu;
     private javax.swing.JButton btnNuevoIntento;
+    private javax.swing.JLabel indicadorPez;
     private javax.swing.JScrollPane jScrollPane1;
     private javax.swing.JLabel lblResultados;
+    private javax.swing.JProgressBar pgbBarra;
     private javax.swing.JPanel pnlBack;
+    private javax.swing.JPanel pnlIndicador;
     private javax.swing.JTextArea txtResultados;
     // End of variables declaration//GEN-END:variables
 }

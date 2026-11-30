@@ -22,7 +22,7 @@ public class VentanaLectura extends javax.swing.JFrame {
         initComponents();
         setLocationRelativeTo(null);
     }
-    public void VentanaLecturaListener(ActionListener listener) {
+    public void ventanaLecturaListener(ActionListener listener) {
         btnMenu.setActionCommand("MENU");
         btnActividades.setActionCommand("EMPEZAR");
 

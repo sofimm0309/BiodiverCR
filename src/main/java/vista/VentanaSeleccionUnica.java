@@ -4,6 +4,8 @@
  */
 package vista;
 
+import java.awt.event.ActionListener;
+
 /**
  *
  * @author amand
@@ -16,8 +18,88 @@ public class VentanaSeleccionUnica extends javax.swing.JFrame {
      */
     public VentanaSeleccionUnica() {
         initComponents();
+        pnlConfirmarMenu.setVisible(false);
+        setLocationRelativeTo(null);
+    }
+    
+    public void ventanaSeleccionUnicaListener(ActionListener listener) {
+        btnOpcion1.setActionCommand("OPCION_0");
+        btnOpcion2.setActionCommand("OPCION_1");
+        btnOpcion3.setActionCommand("OPCION_2");
+        btnOpcion4.setActionCommand("OPCION_3");
+        btnMenu.setActionCommand("MENU");
+        btnAtras.setActionCommand("ATRAS");
+        btnSiguiente.setActionCommand("SIGUIENTE");
+        btnConfirmarMenu.setActionCommand("CONFIRMAR_MENU");
+        btnCancelarMenu.setActionCommand("CANCELAR_MENU");
+
+        btnOpcion1.addActionListener(listener);
+        btnOpcion2.addActionListener(listener);
+        btnOpcion3.addActionListener(listener);
+        btnOpcion4.addActionListener(listener);
+        btnMenu.addActionListener(listener);
+        btnAtras.addActionListener(listener);
+        btnSiguiente.addActionListener(listener);
+        btnConfirmarMenu.addActionListener(listener);
+        btnCancelarMenu.addActionListener(listener);
     }
 
+    public void mostrarActividad(int numero) {
+        lblActividad.setText("1 de 3 · Selección única (" + numero + "/2)");
+    }
+
+    public void mostrarEnunciado(String enunciado) {
+        txtEnunciado.setText(enunciado);
+    }
+
+    public void mostrarOpciones(String[] opciones) {
+        btnOpcion1.setText(opciones[0]);
+        btnOpcion2.setText(opciones[1]);
+        btnOpcion3.setText(opciones[2]);
+        btnOpcion4.setText(opciones[3]);
+    }
+
+    public void habilitarOpciones(boolean habilitar) {
+        btnOpcion1.setEnabled(habilitar);
+        btnOpcion2.setEnabled(habilitar);
+        btnOpcion3.setEnabled(habilitar);
+        btnOpcion4.setEnabled(habilitar);
+    }
+
+    public void habilitarAtras(boolean habilitar) {
+        btnAtras.setEnabled(habilitar);
+    }
+
+    public void habilitarSiguiente(boolean habilitar) {
+        btnSiguiente.setEnabled(habilitar);
+    }
+
+    public void mostrarPanelRetroalimentacion(boolean visible) {
+        pnlRetroAlimentacion.setVisible(visible);
+    }
+
+    public void mostrarRetroalimentacion(String resultado, String explicacion) {
+        lblResultado.setText(resultado);
+        txtRetroAlimentacion.setText(explicacion);
+    }
+
+    public void mostrarPuntos(int puntaje, int maximo) {
+        lblPuntos.setText("Puntos " + puntaje + "/" + maximo);
+    }
+
+    public void mostrarTiempo(String tiempo) {
+        lblTiempo.setText(tiempo);
+    }
+
+    public void mostrarConfirmacion(boolean visible) {
+        pnlConfirmarMenu.setVisible(visible);
+        btnMenu.setEnabled(!visible);
+    }
+
+    public void mostrarProgreso(int etapas) {
+        int recorrido = pgbBarra.getBounds().width - indicadorPez.getBounds().width;
+        indicadorPez.setLocation(recorrido * etapas / 3, indicadorPez.getBounds().y);
+    }
     /**
      * This method is called from within the constructor to initialize the form.
      * WARNING: Do NOT modify this code. The content of this method is always
@@ -28,14 +110,16 @@ public class VentanaSeleccionUnica extends javax.swing.JFrame {
     private void initComponents() {
 
         pnlBack = new javax.swing.JPanel();
+        pnlIndicador = new javax.swing.JPanel();
+        indicadorPez = new javax.swing.JLabel();
         pgbBarra = new javax.swing.JProgressBar();
         btnMenu = new javax.swing.JButton();
         lblActividad = new javax.swing.JLabel();
-        lblEnunciado = new javax.swing.JLabel();
+        txtEnunciado = new javax.swing.JTextArea();
         pnlRetroAlimentacion = new javax.swing.JPanel();
         lblResultado = new javax.swing.JLabel();
         lblPuntos = new javax.swing.JLabel();
-        lblRetroAlimentacion = new javax.swing.JLabel();
+        txtRetroAlimentacion = new javax.swing.JTextArea();
         btnOpcion1 = new javax.swing.JButton();
         btnOpcion2 = new javax.swing.JButton();
         btnOpcion4 = new javax.swing.JButton();
@@ -43,6 +127,10 @@ public class VentanaSeleccionUnica extends javax.swing.JFrame {
         btnSiguiente = new javax.swing.JButton();
         lblTiempo = new javax.swing.JLabel();
         btnOpcion3 = new javax.swing.JButton();
+        pnlConfirmarMenu = new javax.swing.JPanel();
+        lblConfirmarMenu = new javax.swing.JLabel();
+        btnConfirmarMenu = new javax.swing.JButton();
+        btnCancelarMenu = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setResizable(false);
@@ -53,6 +141,17 @@ public class VentanaSeleccionUnica extends javax.swing.JFrame {
         pnlBack.setMinimumSize(new java.awt.Dimension(700, 490));
         pnlBack.setPreferredSize(new java.awt.Dimension(700, 490));
         pnlBack.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
+
+        pnlIndicador.setBackground(new java.awt.Color(204, 204, 204));
+        pnlIndicador.setLayout(null);
+
+        indicadorPez.setText("Bob");
+        pnlIndicador.add(indicadorPez);
+        indicadorPez.setBounds(0, 0, 30, 20);
+
+        pnlBack.add(pnlIndicador, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 80, 620, 20));
+
+        pgbBarra.setForeground(new java.awt.Color(0, 204, 102));
         pnlBack.add(pgbBarra, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 80, 620, 20));
 
         btnMenu.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
@@ -64,9 +163,12 @@ public class VentanaSeleccionUnica extends javax.swing.JFrame {
         lblActividad.setText("Actividad : 1 de 3");
         pnlBack.add(lblActividad, new org.netbeans.lib.awtextra.AbsoluteConstraints(300, 30, -1, -1));
 
-        lblEnunciado.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
-        lblEnunciado.setText("Enunciado");
-        pnlBack.add(lblEnunciado, new org.netbeans.lib.awtextra.AbsoluteConstraints(160, 130, 420, -1));
+        txtEnunciado.setEditable(false);
+        txtEnunciado.setColumns(20);
+        txtEnunciado.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        txtEnunciado.setRows(5);
+        txtEnunciado.setText("Enunciado:");
+        pnlBack.add(txtEnunciado, new org.netbeans.lib.awtextra.AbsoluteConstraints(210, 44, -1, 50));
 
         pnlRetroAlimentacion.setBackground(new java.awt.Color(204, 204, 204));
         pnlRetroAlimentacion.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
@@ -77,8 +179,12 @@ public class VentanaSeleccionUnica extends javax.swing.JFrame {
         lblPuntos.setText("puntos :");
         pnlRetroAlimentacion.add(lblPuntos, new org.netbeans.lib.awtextra.AbsoluteConstraints(115, 6, 51, -1));
 
-        lblRetroAlimentacion.setText("Retroalimentacion");
-        pnlRetroAlimentacion.add(lblRetroAlimentacion, new org.netbeans.lib.awtextra.AbsoluteConstraints(19, 28, 133, -1));
+        txtRetroAlimentacion.setEditable(false);
+        txtRetroAlimentacion.setBackground(new java.awt.Color(204, 204, 204));
+        txtRetroAlimentacion.setColumns(20);
+        txtRetroAlimentacion.setRows(5);
+        txtRetroAlimentacion.setText("Retroalimentacion:");
+        pnlRetroAlimentacion.add(txtRetroAlimentacion, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 30, 170, 20));
 
         pnlBack.add(pnlRetroAlimentacion, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 380, 370, 60));
 
@@ -103,7 +209,25 @@ public class VentanaSeleccionUnica extends javax.swing.JFrame {
         btnOpcion3.setText("Opcion 1");
         pnlBack.add(btnOpcion3, new org.netbeans.lib.awtextra.AbsoluteConstraints(140, 270, 440, 40));
 
+        pnlConfirmarMenu.setBackground(new java.awt.Color(240, 240, 240));
+        pnlConfirmarMenu.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
+
+        lblConfirmarMenu.setFont(new java.awt.Font("Dialog", 1, 14)); // NOI18N
+        lblConfirmarMenu.setText("¿Estás seguro de regresar al menú? No se guardará el progreso");
+        pnlConfirmarMenu.add(lblConfirmarMenu, new org.netbeans.lib.awtextra.AbsoluteConstraints(70, 85, 570, 30));
+
+        btnConfirmarMenu.setFont(new java.awt.Font("Dialog", 1, 14)); // NOI18N
+        btnConfirmarMenu.setText("Sí");
+        pnlConfirmarMenu.add(btnConfirmarMenu, new org.netbeans.lib.awtextra.AbsoluteConstraints(195, 135, 140, 40));
+
+        btnCancelarMenu.setFont(new java.awt.Font("Dialog", 1, 14)); // NOI18N
+        btnCancelarMenu.setText("No");
+        pnlConfirmarMenu.add(btnCancelarMenu, new org.netbeans.lib.awtextra.AbsoluteConstraints(365, 135, 140, 40));
+
+        pnlBack.add(pnlConfirmarMenu, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 100, 700, 385));
+
         getContentPane().add(pnlBack, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 700, 490));
+        pnlBack.getAccessibleContext().setAccessibleParent(pnlBack);
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
@@ -118,20 +242,26 @@ public class VentanaSeleccionUnica extends javax.swing.JFrame {
     
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JButton btnAtras;
+    private javax.swing.JButton btnCancelarMenu;
+    private javax.swing.JButton btnConfirmarMenu;
     private javax.swing.JButton btnMenu;
     private javax.swing.JButton btnOpcion1;
     private javax.swing.JButton btnOpcion2;
     private javax.swing.JButton btnOpcion3;
     private javax.swing.JButton btnOpcion4;
     private javax.swing.JButton btnSiguiente;
+    private javax.swing.JLabel indicadorPez;
     private javax.swing.JLabel lblActividad;
-    private javax.swing.JLabel lblEnunciado;
+    private javax.swing.JLabel lblConfirmarMenu;
     private javax.swing.JLabel lblPuntos;
     private javax.swing.JLabel lblResultado;
-    private javax.swing.JLabel lblRetroAlimentacion;
     private javax.swing.JLabel lblTiempo;
     private javax.swing.JProgressBar pgbBarra;
     private javax.swing.JPanel pnlBack;
+    private javax.swing.JPanel pnlConfirmarMenu;
+    private javax.swing.JPanel pnlIndicador;
     private javax.swing.JPanel pnlRetroAlimentacion;
+    private javax.swing.JTextArea txtEnunciado;
+    private javax.swing.JTextArea txtRetroAlimentacion;
     // End of variables declaration//GEN-END:variables
 }

@@ -4,6 +4,8 @@
  */
 package vista;
 
+import java.awt.event.ActionListener;
+
 /**
  *
  * @author amand
@@ -17,6 +19,34 @@ public class VentanaPrincipal extends javax.swing.JFrame {
      */
     public VentanaPrincipal() {
         initComponents();
+         setLocationRelativeTo(null);
+    }
+    
+    public void ventanaPrincipalListener(ActionListener listener) {
+        btnCapitulo1.setActionCommand("CAPITULO_0");
+        btnCapitulo2.setActionCommand("CAPITULO_1");
+        btnCapitulo3.setActionCommand("CAPITULO_2");
+        btnCapitulo4.setActionCommand("CAPITULO_3");
+        btnVerResultados.setActionCommand("RESULTADOS");
+        btnSalir.setActionCommand("SALIR");
+
+        btnCapitulo1.addActionListener(listener);
+        btnCapitulo2.addActionListener(listener);
+        btnCapitulo3.addActionListener(listener);
+        btnCapitulo4.addActionListener(listener);
+        btnVerResultados.addActionListener(listener);
+        btnSalir.addActionListener(listener);
+    }
+    
+    public void mostrarDescripcion(String descripcion) {
+        txtDescripcion.setText(descripcion);
+    }
+    
+     public void mostrarCapitulos(String capitulo1, String capitulo2, String capitulo3, String capitulo4) {
+        btnCapitulo1.setText(capitulo1);
+        btnCapitulo2.setText(capitulo2);
+        btnCapitulo3.setText(capitulo3);
+        btnCapitulo4.setText(capitulo4);
     }
 
     /**
