@@ -17,7 +17,6 @@ public class VentanaResultados extends javax.swing.JFrame {
      */
     public VentanaResultados() {
         initComponents();
-        initComponents();
         setLocationRelativeTo(null);
     }
 

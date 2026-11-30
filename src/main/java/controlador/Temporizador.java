@@ -40,7 +40,7 @@ public class Temporizador {
     }
     
     public int getSegundosUsados() {
-        return limite = segundosRestantes;
+        return limite - segundosRestantes;
     }
     
 }

@@ -11,17 +11,15 @@ import java.awt.event.ActionListener;
  * @author amand
  */
 public class VentanaPrincipal extends javax.swing.JFrame {
-    
-  
 
     /**
      * Creates new form VentanaPrincipal
      */
     public VentanaPrincipal() {
         initComponents();
-         setLocationRelativeTo(null);
+        setLocationRelativeTo(null);
     }
-    
+
     public void ventanaPrincipalListener(ActionListener listener) {
         btnCapitulo1.setActionCommand("CAPITULO_0");
         btnCapitulo2.setActionCommand("CAPITULO_1");
@@ -37,12 +35,12 @@ public class VentanaPrincipal extends javax.swing.JFrame {
         btnVerResultados.addActionListener(listener);
         btnSalir.addActionListener(listener);
     }
-    
+
     public void mostrarDescripcion(String descripcion) {
         txtDescripcion.setText(descripcion);
     }
-    
-     public void mostrarCapitulos(String capitulo1, String capitulo2, String capitulo3, String capitulo4) {
+
+    public void mostrarCapitulos(String capitulo1, String capitulo2, String capitulo3, String capitulo4) {
         btnCapitulo1.setText(capitulo1);
         btnCapitulo2.setText(capitulo2);
         btnCapitulo3.setText(capitulo3);
@@ -122,11 +120,9 @@ public class VentanaPrincipal extends javax.swing.JFrame {
     /**
      * @param args the command line arguments
      */
-   
-        //</editor-fold>
+    //</editor-fold>
 
-        /* Create and display the form */
-     
+    /* Create and display the form */
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JButton btnCapitulo1;
