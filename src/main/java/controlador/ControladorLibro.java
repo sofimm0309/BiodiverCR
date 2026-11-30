@@ -16,6 +16,7 @@ import modelo.Libro;
 import modelo.PreguntaSeleccionUnica;
 import modelo.PreguntaVerdaderoFalso;
 import modelo.ResultadoIntento;
+import vista.VentanaConfirmarMenu;
 import vista.VentanaLectura;
 import vista.VentanaPareo;
 import vista.VentanaPrincipal;
@@ -37,12 +38,15 @@ public class ControladorLibro implements ActionListener {
     private int capituloActual;
     private boolean resultadosGenerales;
     private boolean confirmandoSalida;
+    private VentanaConfirmarMenu confirmacionMenu;
 
     public ControladorLibro() {
         libro = new Libro();
         temporizador = new Temporizador(e -> actualizarReloj());
         menu = new VentanaPrincipal();
         menu.ventanaPrincipalListener(this);
+        confirmacionMenu = new VentanaConfirmarMenu();
+        confirmacionMenu.ventanaConfirmarMenuListener(this);
         menu.mostrarDescripcion("Explora la biodiversidad del Pacifico costarricense.\n"
                 + "Lee y juega para descubrir sus bosques, manglares, \n"
                 + "playas e islas.");
@@ -62,8 +66,10 @@ public class ControladorLibro implements ActionListener {
         if (confirmandoSalida) {
             switch (opcion) {
                 case "CONFIRMAR_MENU":
+                    mostrarConfirmacion(false);
                     descartarIntento();
                     break;
+
                 case "CANCELAR_MENU":
                     mostrarConfirmacion(false);
                     break;
@@ -444,17 +450,13 @@ public class ControladorLibro implements ActionListener {
     private void mostrarConfirmacion(boolean mostrar) {
 
         confirmandoSalida = mostrar;
-        switch (intento.getPregunta().getTipo()) {
-            case "Selección única":
-                ((VentanaSeleccionUnica) ventana).mostrarConfirmacion(mostrar);
-                break;
-            case "Verdadero/Falso":
-                ((VentanaVerdaderoFalso) ventana).mostrarConfirmacion(mostrar);
-                break;
-            case "Pareo":
-                ((VentanaPareo) ventana).mostrarConfirmacion(mostrar);
-                break;
+
+        if (mostrar) {
+            confirmacionMenu.setLocationRelativeTo(ventana);
         }
+
+        ventana.setEnabled(!mostrar);
+        confirmacionMenu.setVisible(mostrar);
     }
 
     private void descartarIntento() {
@@ -475,6 +477,9 @@ public class ControladorLibro implements ActionListener {
         confirmandoSalida = false;
 
         if (tiempoAgotado) {
+            if (confirmandoSalida) {
+                mostrarConfirmacion(false);
+            }
             JOptionPane.showMessageDialog(ventana, "Se ha acabado el tiempo, lo siento!");
         }
 
@@ -525,8 +530,8 @@ public class ControladorLibro implements ActionListener {
         resultados.mostrarBarra(false);
         mostrar(resultados);
     }
-    
-     private String describirIntento(ResultadoIntento resultado) {
+
+    private String describirIntento(ResultadoIntento resultado) {
 
         int segundos = resultado.getSegundos();
         int minutos = segundos / 60;
@@ -544,8 +549,8 @@ public class ControladorLibro implements ActionListener {
                 + "   |   Desempeño " + porcentaje(resultado.getPorcentaje())
                 + "\nTiempo empleado " + tiempo + "\n";
     }
-     
-     private String porcentaje(double valor) {
+
+    private String porcentaje(double valor) {
         return String.format("%.1f", valor) + "%";
     }
 

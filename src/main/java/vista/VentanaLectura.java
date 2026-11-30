@@ -90,11 +90,11 @@ public class VentanaLectura extends javax.swing.JFrame {
         pnlBack.add(btnMenu, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 20, 55, 40));
 
         txtObjetivo.setEditable(false);
-        txtObjetivo.setColumns(20);
         txtObjetivo.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         txtObjetivo.setRows(5);
         txtObjetivo.setText("Objetivo\n");
-        pnlBack.add(txtObjetivo, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 100, -1, 40));
+        txtObjetivo.setOpaque(false);
+        pnlBack.add(txtObjetivo, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 100, 320, 40));
 
         lblImagen.setText("Imagen");
         pnlBack.add(lblImagen, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 150, 232, 198));

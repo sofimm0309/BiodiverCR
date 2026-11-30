@@ -51,6 +51,8 @@ public class VentanaResultados extends javax.swing.JFrame {
     }
 
     public void mostrarProgreso(int etapas) {
+        pgbBarra.setValue(etapas * 100 / 3);
+
         int recorrido = pgbBarra.getBounds().width - indicadorPez.getBounds().width;
         indicadorPez.setLocation(recorrido * etapas / 3, indicadorPez.getBounds().y);
     }
@@ -84,12 +86,12 @@ public class VentanaResultados extends javax.swing.JFrame {
         pnlIndicador.setOpaque(false);
         pnlIndicador.setLayout(null);
 
-        indicadorPez.setBackground(new java.awt.Color(245, 174, 47));
-        indicadorPez.setOpaque(true);
+        indicadorPez.setBackground(new java.awt.Color(255, 255, 255));
+        indicadorPez.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/BobEsponja30x20.gif"))); // NOI18N
         pnlIndicador.add(indicadorPez);
-        indicadorPez.setBounds(0, 1, 18, 18);
+        indicadorPez.setBounds(0, 0, 30, 20);
 
-        pgbBarra.setForeground(new java.awt.Color(28, 114, 94));
+        pgbBarra.setForeground(new java.awt.Color(102, 255, 102));
         pnlIndicador.add(pgbBarra);
         pgbBarra.setBounds(0, 0, 600, 20);
 
@@ -103,7 +105,7 @@ public class VentanaResultados extends javax.swing.JFrame {
 
         lblResultados.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
         lblResultados.setText("RESULTADOS");
-        pnlBack.add(lblResultados, new org.netbeans.lib.awtextra.AbsoluteConstraints(310, 30, -1, -1));
+        pnlBack.add(lblResultados, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 30, -1, -1));
 
         txtResultados.setColumns(20);
         txtResultados.setRows(5);
