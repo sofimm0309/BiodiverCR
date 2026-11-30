@@ -4,6 +4,9 @@
  */
 package vista;
 
+import java.awt.event.ActionListener;
+import javax.swing.ImageIcon;
+
 /**
  *
  * @author amand
@@ -17,7 +20,37 @@ public class VentanaLectura extends javax.swing.JFrame {
      */
     public VentanaLectura() {
         initComponents();
+        setLocationRelativeTo(null);
     }
+    public void VentanaLecturaListener(ActionListener listener) {
+        btnMenu.setActionCommand("MENU");
+        btnActividades.setActionCommand("EMPEZAR");
+
+        btnMenu.addActionListener(listener);
+        btnActividades.addActionListener(listener);
+    }
+
+    public void mostrarTitulo(String titulo) {
+        txtCapitulo.setText(titulo);
+    }
+
+    public void mostrarObjetivo(String objetivo) {
+        txtObjetivo.setText("Objetivo de aprendizaje\n" + objetivo);
+    }
+
+    public void mostrarContenido(String contenido) {
+        txtContenido.setText(contenido);
+    }
+
+    public void mostrarImagen(String ruta) {
+        if (getClass().getResource(ruta) != null) {
+            lblImagen.setIcon(new ImageIcon(getClass().getResource(ruta)));
+            lblImagen.setText("");
+        } else {
+            lblImagen.setText("Ilustración no disponible");
+        }
+    }
+    
 
     /**
      * This method is called from within the constructor to initialize the form.
@@ -32,8 +65,8 @@ public class VentanaLectura extends javax.swing.JFrame {
         txtCapitulo = new javax.swing.JLabel();
         btnActividades = new javax.swing.JButton();
         btnMenu = new javax.swing.JButton();
+        txtObjetivo = new javax.swing.JTextArea();
         lblImagen = new javax.swing.JLabel();
-        lblObjetivo = new javax.swing.JLabel();
         jScrollPane1 = new javax.swing.JScrollPane();
         txtContenido = new javax.swing.JTextArea();
 
@@ -56,13 +89,17 @@ public class VentanaLectura extends javax.swing.JFrame {
         btnMenu.addActionListener(this::btnMenuActionPerformed);
         pnlBack.add(btnMenu, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 20, 55, 40));
 
+        txtObjetivo.setEditable(false);
+        txtObjetivo.setColumns(20);
+        txtObjetivo.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        txtObjetivo.setRows(5);
+        txtObjetivo.setText("Objetivo\n");
+        pnlBack.add(txtObjetivo, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 100, -1, 40));
+
         lblImagen.setText("Imagen");
         pnlBack.add(lblImagen, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 150, 232, 198));
 
-        lblObjetivo.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
-        lblObjetivo.setText("Objetivo :");
-        pnlBack.add(lblObjetivo, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 130, 185, -1));
-
+        txtContenido.setEditable(false);
         txtContenido.setColumns(20);
         txtContenido.setRows(5);
         jScrollPane1.setViewportView(txtContenido);
@@ -88,9 +125,9 @@ public class VentanaLectura extends javax.swing.JFrame {
     private javax.swing.JButton btnMenu;
     private javax.swing.JScrollPane jScrollPane1;
     private javax.swing.JLabel lblImagen;
-    private javax.swing.JLabel lblObjetivo;
     private javax.swing.JPanel pnlBack;
     private javax.swing.JLabel txtCapitulo;
     private javax.swing.JTextArea txtContenido;
+    private javax.swing.JTextArea txtObjetivo;
     // End of variables declaration//GEN-END:variables
 }
