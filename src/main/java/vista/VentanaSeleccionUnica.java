@@ -176,23 +176,23 @@ public class VentanaSeleccionUnica extends javax.swing.JFrame {
         lblResultado.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
         lblResultado.setForeground(new java.awt.Color(18, 51, 47));
         lblResultado.setText("Resultado : ");
-        pnlRetroAlimentacion.add(lblResultado, new org.netbeans.lib.awtextra.AbsoluteConstraints(19, 6, 140, -1));
+        pnlRetroAlimentacion.add(lblResultado, new org.netbeans.lib.awtextra.AbsoluteConstraints(19, 6, 170, -1));
 
         lblPuntos.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
         lblPuntos.setForeground(new java.awt.Color(18, 51, 47));
         lblPuntos.setText("puntos :");
-        pnlRetroAlimentacion.add(lblPuntos, new org.netbeans.lib.awtextra.AbsoluteConstraints(200, 4, 120, -1));
+        pnlRetroAlimentacion.add(lblPuntos, new org.netbeans.lib.awtextra.AbsoluteConstraints(200, 4, 150, -1));
 
         txtRetroAlimentacion.setEditable(false);
         txtRetroAlimentacion.setBackground(new java.awt.Color(234, 244, 241));
         txtRetroAlimentacion.setColumns(20);
-        txtRetroAlimentacion.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
+        txtRetroAlimentacion.setFont(new java.awt.Font("SimSun", 1, 10)); // NOI18N
         txtRetroAlimentacion.setForeground(new java.awt.Color(18, 51, 47));
         txtRetroAlimentacion.setRows(5);
         txtRetroAlimentacion.setText("Retroalimentacion:");
-        pnlRetroAlimentacion.add(txtRetroAlimentacion, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 30, 330, 30));
+        pnlRetroAlimentacion.add(txtRetroAlimentacion, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 30, 330, 50));
 
-        pnlBack.add(pnlRetroAlimentacion, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 380, 370, 70));
+        pnlBack.add(pnlRetroAlimentacion, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 380, 370, 90));
 
         btnOpcion1.setBackground(new java.awt.Color(15, 118, 110));
         btnOpcion1.setFont(new java.awt.Font("SimSun", 1, 18)); // NOI18N

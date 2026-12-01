@@ -87,6 +87,10 @@ public class VentanaVerdaderoFalso extends javax.swing.JFrame {
         indicadorPez = new javax.swing.JLabel();
         pgbBarra = new javax.swing.JProgressBar();
         lblActividad = new javax.swing.JLabel();
+        pnlRetroAlimentacion = new javax.swing.JPanel();
+        lblResultado = new javax.swing.JLabel();
+        lblPuntos = new javax.swing.JLabel();
+        txtRetroAlimentacion = new javax.swing.JTextArea();
         txtEnunciado = new javax.swing.JTextArea();
         jScrollPane1 = new javax.swing.JScrollPane();
         btnVerdadero = new javax.swing.JButton();
@@ -94,10 +98,6 @@ public class VentanaVerdaderoFalso extends javax.swing.JFrame {
         lblTiempo = new javax.swing.JLabel();
         btnAtras = new javax.swing.JButton();
         btnSiguiente = new javax.swing.JButton();
-        pnlRetroAlimentacion = new javax.swing.JPanel();
-        lblResultado = new javax.swing.JLabel();
-        lblPuntos = new javax.swing.JLabel();
-        txtRetroAlimentacion = new javax.swing.JTextArea();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setResizable(false);
@@ -134,6 +134,31 @@ public class VentanaVerdaderoFalso extends javax.swing.JFrame {
         lblActividad.setForeground(new java.awt.Color(18, 51, 47));
         lblActividad.setText("Actividad : 2 de 3");
         pnlBack.add(lblActividad, new org.netbeans.lib.awtextra.AbsoluteConstraints(160, 30, -1, -1));
+
+        pnlRetroAlimentacion.setBackground(new java.awt.Color(242, 210, 147));
+        pnlRetroAlimentacion.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        pnlRetroAlimentacion.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
+
+        lblResultado.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
+        lblResultado.setForeground(new java.awt.Color(18, 51, 47));
+        lblResultado.setText("Resultado : ");
+        pnlRetroAlimentacion.add(lblResultado, new org.netbeans.lib.awtextra.AbsoluteConstraints(19, 6, 160, -1));
+
+        lblPuntos.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
+        lblPuntos.setForeground(new java.awt.Color(18, 51, 47));
+        lblPuntos.setText("puntos :");
+        pnlRetroAlimentacion.add(lblPuntos, new org.netbeans.lib.awtextra.AbsoluteConstraints(200, 4, 130, -1));
+
+        txtRetroAlimentacion.setEditable(false);
+        txtRetroAlimentacion.setBackground(new java.awt.Color(234, 244, 241));
+        txtRetroAlimentacion.setColumns(20);
+        txtRetroAlimentacion.setFont(new java.awt.Font("SimSun", 1, 10)); // NOI18N
+        txtRetroAlimentacion.setForeground(new java.awt.Color(18, 51, 47));
+        txtRetroAlimentacion.setRows(5);
+        txtRetroAlimentacion.setText("Retroalimentacion:");
+        pnlRetroAlimentacion.add(txtRetroAlimentacion, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 30, 320, 40));
+
+        pnlBack.add(pnlRetroAlimentacion, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 380, 370, 80));
 
         txtEnunciado.setEditable(false);
         txtEnunciado.setColumns(20);
@@ -178,30 +203,6 @@ public class VentanaVerdaderoFalso extends javax.swing.JFrame {
         btnSiguiente.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
         btnSiguiente.addActionListener(this::btnSiguienteActionPerformed);
         pnlBack.add(btnSiguiente, new org.netbeans.lib.awtextra.AbsoluteConstraints(570, 430, 110, 40));
-
-        pnlRetroAlimentacion.setBackground(new java.awt.Color(242, 210, 147));
-        pnlRetroAlimentacion.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
-        pnlRetroAlimentacion.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
-
-        lblResultado.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
-        lblResultado.setForeground(new java.awt.Color(18, 51, 47));
-        lblResultado.setText("Resultado : ");
-        pnlRetroAlimentacion.add(lblResultado, new org.netbeans.lib.awtextra.AbsoluteConstraints(19, 6, 160, -1));
-
-        lblPuntos.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
-        lblPuntos.setForeground(new java.awt.Color(18, 51, 47));
-        lblPuntos.setText("puntos :");
-        pnlRetroAlimentacion.add(lblPuntos, new org.netbeans.lib.awtextra.AbsoluteConstraints(200, 4, 100, -1));
-
-        txtRetroAlimentacion.setBackground(new java.awt.Color(234, 244, 241));
-        txtRetroAlimentacion.setColumns(20);
-        txtRetroAlimentacion.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
-        txtRetroAlimentacion.setForeground(new java.awt.Color(18, 51, 47));
-        txtRetroAlimentacion.setRows(5);
-        txtRetroAlimentacion.setText("Retroalimentacion:");
-        pnlRetroAlimentacion.add(txtRetroAlimentacion, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 270, 320, 30));
-
-        pnlBack.add(pnlRetroAlimentacion, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 380, 370, 70));
 
         getContentPane().add(pnlBack, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 700, 490));
 
