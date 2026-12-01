@@ -75,36 +75,51 @@ public class VentanaLectura extends javax.swing.JFrame {
         setSize(new java.awt.Dimension(700, 490));
         getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
+        pnlBack.setBackground(new java.awt.Color(234, 244, 241));
         pnlBack.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        txtCapitulo.setFont(new java.awt.Font("Segoe UI", 1, 24)); // NOI18N
+        txtCapitulo.setFont(new java.awt.Font("SimSun", 1, 24)); // NOI18N
+        txtCapitulo.setForeground(new java.awt.Color(18, 51, 47));
         txtCapitulo.setText("Capitulo X : titulo del capitulo");
-        pnlBack.add(txtCapitulo, new org.netbeans.lib.awtextra.AbsoluteConstraints(190, 30, -1, -1));
+        pnlBack.add(txtCapitulo, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 30, -1, -1));
 
+        btnActividades.setBackground(new java.awt.Color(242, 177, 52));
+        btnActividades.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
+        btnActividades.setForeground(new java.awt.Color(18, 51, 47));
         btnActividades.setText("Empezar Actividades");
-        pnlBack.add(btnActividades, new org.netbeans.lib.awtextra.AbsoluteConstraints(270, 420, -1, 40));
+        btnActividades.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        pnlBack.add(btnActividades, new org.netbeans.lib.awtextra.AbsoluteConstraints(270, 420, 170, 40));
 
+        btnMenu.setBackground(new java.awt.Color(15, 118, 110));
         btnMenu.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        btnMenu.setForeground(new java.awt.Color(255, 255, 255));
         btnMenu.setText("<");
+        btnMenu.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
         btnMenu.addActionListener(this::btnMenuActionPerformed);
         pnlBack.add(btnMenu, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 20, 55, 40));
 
         txtObjetivo.setEditable(false);
-        txtObjetivo.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        txtObjetivo.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
+        txtObjetivo.setForeground(new java.awt.Color(18, 51, 47));
         txtObjetivo.setRows(5);
         txtObjetivo.setText("Objetivo\n");
         txtObjetivo.setOpaque(false);
-        pnlBack.add(txtObjetivo, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 100, 320, 40));
+        pnlBack.add(txtObjetivo, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 80, 390, 60));
 
         lblImagen.setText("Imagen");
+        lblImagen.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
         pnlBack.add(lblImagen, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 150, 232, 198));
 
         txtContenido.setEditable(false);
+        txtContenido.setBackground(new java.awt.Color(252, 245, 218));
         txtContenido.setColumns(20);
+        txtContenido.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
+        txtContenido.setForeground(new java.awt.Color(187, 154, 35));
         txtContenido.setRows(5);
+        txtContenido.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
         jScrollPane1.setViewportView(txtContenido);
 
-        pnlBack.add(jScrollPane1, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 160, 390, 176));
+        pnlBack.add(jScrollPane1, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 150, 390, 200));
 
         getContentPane().add(pnlBack, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 700, 490));
 

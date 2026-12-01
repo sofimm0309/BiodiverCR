@@ -79,6 +79,7 @@ public class VentanaResultados extends javax.swing.JFrame {
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setSize(new java.awt.Dimension(1100, 700));
 
+        pnlBack.setBackground(new java.awt.Color(234, 244, 241));
         pnlBack.setMaximumSize(new java.awt.Dimension(700, 490));
         pnlBack.setMinimumSize(new java.awt.Dimension(700, 490));
         pnlBack.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
@@ -91,23 +92,37 @@ public class VentanaResultados extends javax.swing.JFrame {
         pnlIndicador.add(indicadorPez);
         indicadorPez.setBounds(0, 0, 30, 20);
 
-        pgbBarra.setForeground(new java.awt.Color(102, 255, 102));
+        pgbBarra.setBackground(new java.awt.Color(15, 118, 110));
+        pgbBarra.setForeground(new java.awt.Color(255, 255, 0));
+        pgbBarra.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
         pnlIndicador.add(pgbBarra);
         pgbBarra.setBounds(0, 0, 600, 20);
 
         pnlBack.add(pnlIndicador, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 70, 600, 20));
 
+        btnNuevoIntento.setBackground(new java.awt.Color(15, 118, 110));
+        btnNuevoIntento.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
+        btnNuevoIntento.setForeground(new java.awt.Color(255, 255, 255));
         btnNuevoIntento.setText("Intentar de nuevo");
-        pnlBack.add(btnNuevoIntento, new org.netbeans.lib.awtextra.AbsoluteConstraints(460, 430, 140, 40));
+        btnNuevoIntento.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        pnlBack.add(btnNuevoIntento, new org.netbeans.lib.awtextra.AbsoluteConstraints(510, 430, 170, 40));
 
+        btnMenu.setBackground(new java.awt.Color(15, 118, 110));
+        btnMenu.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
+        btnMenu.setForeground(new java.awt.Color(255, 255, 255));
         btnMenu.setText("Volver al Menú");
-        pnlBack.add(btnMenu, new org.netbeans.lib.awtextra.AbsoluteConstraints(150, 430, 140, 40));
+        btnMenu.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        pnlBack.add(btnMenu, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 430, 140, 40));
 
-        lblResultados.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        lblResultados.setFont(new java.awt.Font("SimSun", 1, 24)); // NOI18N
+        lblResultados.setForeground(new java.awt.Color(18, 51, 47));
         lblResultados.setText("RESULTADOS");
         pnlBack.add(lblResultados, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 30, -1, -1));
 
+        txtResultados.setBackground(new java.awt.Color(234, 244, 241));
         txtResultados.setColumns(20);
+        txtResultados.setFont(new java.awt.Font("SimSun", 1, 18)); // NOI18N
+        txtResultados.setForeground(new java.awt.Color(18, 51, 47));
         txtResultados.setRows(5);
         txtResultados.setText("Resultados");
         jScrollPane1.setViewportView(txtResultados);

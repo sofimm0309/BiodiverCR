@@ -47,28 +47,35 @@ public class VentanaConfirmarMenu extends javax.swing.JFrame {
         pnlConfirmarMenu.setBackground(new java.awt.Color(240, 240, 240));
         pnlConfirmarMenu.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        lblConfirmarMenu.setFont(new java.awt.Font("Dialog", 1, 14)); // NOI18N
+        lblConfirmarMenu.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
+        lblConfirmarMenu.setForeground(new java.awt.Color(18, 51, 47));
         lblConfirmarMenu.setText("¿Estás seguro de regresar al menú? No se guardará el progreso");
         pnlConfirmarMenu.add(lblConfirmarMenu, new org.netbeans.lib.awtextra.AbsoluteConstraints(150, 90, 470, 30));
 
+        btnSi.setBackground(new java.awt.Color(242, 177, 52));
         btnSi.setFont(new java.awt.Font("Dialog", 1, 14)); // NOI18N
+        btnSi.setForeground(new java.awt.Color(18, 51, 47));
         btnSi.setText("Sí");
+        btnSi.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
         pnlConfirmarMenu.add(btnSi, new org.netbeans.lib.awtextra.AbsoluteConstraints(195, 135, 140, 40));
 
+        btnNo.setBackground(new java.awt.Color(242, 177, 52));
         btnNo.setFont(new java.awt.Font("Dialog", 1, 14)); // NOI18N
+        btnNo.setForeground(new java.awt.Color(18, 51, 47));
         btnNo.setText("No");
+        btnNo.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
         pnlConfirmarMenu.add(btnNo, new org.netbeans.lib.awtextra.AbsoluteConstraints(365, 135, 140, 40));
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 700, Short.MAX_VALUE)
+            .addGap(0, 715, Short.MAX_VALUE)
             .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                 .addGroup(layout.createSequentialGroup()
-                    .addGap(0, 0, Short.MAX_VALUE)
+                    .addGap(0, 7, Short.MAX_VALUE)
                     .addComponent(pnlConfirmarMenu, javax.swing.GroupLayout.PREFERRED_SIZE, 700, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addGap(0, 0, Short.MAX_VALUE)))
+                    .addGap(0, 8, Short.MAX_VALUE)))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)

@@ -83,57 +83,75 @@ public class VentanaPrincipal extends javax.swing.JFrame {
         lblTitulo.setText("BioDiver CR");
         pnlBack.add(lblTitulo, new org.netbeans.lib.awtextra.AbsoluteConstraints(272, 20, 150, 50));
 
-        lblSubtitulo.setFont(new java.awt.Font("Segoe UI Emoji", 1, 24)); // NOI18N
+        lblSubtitulo.setFont(new java.awt.Font("SimSun-ExtG", 1, 24)); // NOI18N
         lblSubtitulo.setForeground(new java.awt.Color(255, 255, 255));
-        lblSubtitulo.setText("Elige un capítulo");
-        pnlBack.add(lblSubtitulo, new org.netbeans.lib.awtextra.AbsoluteConstraints(250, 180, -1, -1));
+        lblSubtitulo.setText("Elige un capitulo:");
+        pnlBack.add(lblSubtitulo, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 250, -1, -1));
 
-        btnCapitulo3.setBackground(new java.awt.Color(249, 214, 179));
-        btnCapitulo3.setFont(new java.awt.Font("Segoe UI Historic", 1, 14)); // NOI18N
-        btnCapitulo3.setForeground(new java.awt.Color(153, 98, 67));
+        btnCapitulo3.setBackground(new java.awt.Color(255, 221, 99));
+        btnCapitulo3.setFont(new java.awt.Font("SimSun", 1, 18)); // NOI18N
+        btnCapitulo3.setForeground(new java.awt.Color(163, 127, 0));
         btnCapitulo3.setText("Capitulo 1");
-        pnlBack.add(btnCapitulo3, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 240, 140, 81));
+        btnCapitulo3.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnCapitulo3.addActionListener(this::btnCapitulo3ActionPerformed);
+        pnlBack.add(btnCapitulo3, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 390, 220, 81));
 
-        btnCapitulo1.setBackground(new java.awt.Color(115, 62, 34));
-        btnCapitulo1.setFont(new java.awt.Font("Segoe UI Historic", 1, 14)); // NOI18N
-        btnCapitulo1.setForeground(new java.awt.Color(252, 245, 228));
+        btnCapitulo1.setBackground(new java.awt.Color(102, 153, 0));
+        btnCapitulo1.setFont(new java.awt.Font("SimSun", 1, 18)); // NOI18N
+        btnCapitulo1.setForeground(new java.awt.Color(220, 250, 130));
         btnCapitulo1.setText("Capitulo 1");
         btnCapitulo1.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
-        pnlBack.add(btnCapitulo1, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 240, 140, 81));
+        btnCapitulo1.addActionListener(this::btnCapitulo1ActionPerformed);
+        pnlBack.add(btnCapitulo1, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 300, 220, 81));
 
-        btnCapitulo2.setFont(new java.awt.Font("Segoe UI Historic", 1, 14)); // NOI18N
+        btnCapitulo2.setBackground(new java.awt.Color(153, 102, 0));
+        btnCapitulo2.setFont(new java.awt.Font("SimSun", 1, 18)); // NOI18N
+        btnCapitulo2.setForeground(new java.awt.Color(239, 207, 144));
         btnCapitulo2.setText("Capitulo 1");
-        pnlBack.add(btnCapitulo2, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 240, 140, 81));
+        btnCapitulo2.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        pnlBack.add(btnCapitulo2, new org.netbeans.lib.awtextra.AbsoluteConstraints(290, 300, 220, 81));
 
-        btnCapitulo4.setFont(new java.awt.Font("Segoe UI Historic", 1, 14)); // NOI18N
+        btnCapitulo4.setBackground(new java.awt.Color(2, 140, 231));
+        btnCapitulo4.setFont(new java.awt.Font("SimSun", 1, 18)); // NOI18N
+        btnCapitulo4.setForeground(new java.awt.Color(193, 230, 255));
         btnCapitulo4.setText("Capitulo 1");
-        pnlBack.add(btnCapitulo4, new org.netbeans.lib.awtextra.AbsoluteConstraints(500, 240, 140, 81));
+        btnCapitulo4.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnCapitulo4.addActionListener(this::btnCapitulo4ActionPerformed);
+        pnlBack.add(btnCapitulo4, new org.netbeans.lib.awtextra.AbsoluteConstraints(290, 390, 220, 81));
 
-        lblDescripcion2.setFont(new java.awt.Font("Verdana", 1, 18)); // NOI18N
-        lblDescripcion2.setForeground(new java.awt.Color(255, 219, 126));
+        lblDescripcion2.setFont(new java.awt.Font("SimSun", 1, 18)); // NOI18N
+        lblDescripcion2.setForeground(new java.awt.Color(255, 255, 255));
         lblDescripcion2.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         lblDescripcion2.setText("Descipcion");
-        pnlBack.add(lblDescripcion2, new org.netbeans.lib.awtextra.AbsoluteConstraints(-20, 110, 760, -1));
+        pnlBack.add(lblDescripcion2, new org.netbeans.lib.awtextra.AbsoluteConstraints(-20, 130, 760, 20));
 
-        lblDescripcion3.setFont(new java.awt.Font("Verdana", 1, 18)); // NOI18N
-        lblDescripcion3.setForeground(new java.awt.Color(255, 219, 126));
+        lblDescripcion3.setFont(new java.awt.Font("SimSun", 1, 18)); // NOI18N
+        lblDescripcion3.setForeground(new java.awt.Color(255, 255, 255));
         lblDescripcion3.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         lblDescripcion3.setText("Descripcion");
-        pnlBack.add(lblDescripcion3, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 130, 610, -1));
+        pnlBack.add(lblDescripcion3, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 150, 610, 20));
 
-        lblDescripcion1.setFont(new java.awt.Font("Verdana", 1, 18)); // NOI18N
-        lblDescripcion1.setForeground(new java.awt.Color(255, 219, 126));
+        lblDescripcion1.setFont(new java.awt.Font("SimSun", 1, 18)); // NOI18N
+        lblDescripcion1.setForeground(new java.awt.Color(255, 255, 255));
         lblDescripcion1.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         lblDescripcion1.setText("Descripcion");
-        pnlBack.add(lblDescripcion1, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 90, 630, -1));
+        pnlBack.add(lblDescripcion1, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 110, 630, 20));
 
-        btnVerResultados.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
+        btnVerResultados.setBackground(new java.awt.Color(0, 123, 206));
+        btnVerResultados.setFont(new java.awt.Font("SimSun", 1, 18)); // NOI18N
+        btnVerResultados.setForeground(new java.awt.Color(255, 255, 255));
         btnVerResultados.setText("Ver Resultados");
-        pnlBack.add(btnVerResultados, new org.netbeans.lib.awtextra.AbsoluteConstraints(154, 350, 170, 41));
+        btnVerResultados.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        pnlBack.add(btnVerResultados, new org.netbeans.lib.awtextra.AbsoluteConstraints(500, 30, 170, 41));
 
-        btnSalir.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
+        btnSalir.setBackground(new java.awt.Color(0, 123, 206));
+        btnSalir.setFont(new java.awt.Font("SimSun", 1, 18)); // NOI18N
+        btnSalir.setForeground(new java.awt.Color(255, 255, 255));
         btnSalir.setText("Salir");
-        pnlBack.add(btnSalir, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 350, 124, 41));
+        btnSalir.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnSalir.setFocusPainted(false);
+        btnSalir.addActionListener(this::btnSalirActionPerformed);
+        pnlBack.add(btnSalir, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 30, 124, 41));
 
         lblFondo.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/fondo 1.gif"))); // NOI18N
         pnlBack.add(lblFondo, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 700, 490));
@@ -142,6 +160,22 @@ public class VentanaPrincipal extends javax.swing.JFrame {
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
+
+    private void btnCapitulo4ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnCapitulo4ActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnCapitulo4ActionPerformed
+
+    private void btnCapitulo1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnCapitulo1ActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnCapitulo1ActionPerformed
+
+    private void btnCapitulo3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnCapitulo3ActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnCapitulo3ActionPerformed
+
+    private void btnSalirActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnSalirActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnSalirActionPerformed
 
     /**
      * @param args the command line arguments
