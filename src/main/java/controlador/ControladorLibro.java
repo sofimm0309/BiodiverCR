@@ -474,7 +474,6 @@ public class ControladorLibro implements ActionListener {
         String titulo = "Resultados · " + intento.getCapitulo().getTitulo();
         intento = null;
         resultadosGenerales = false;
-        confirmandoSalida = false;
 
         if (tiempoAgotado) {
             if (confirmandoSalida) {
@@ -482,6 +481,7 @@ public class ControladorLibro implements ActionListener {
             }
             JOptionPane.showMessageDialog(ventana, "Se ha acabado el tiempo, lo siento!");
         }
+        confirmandoSalida = false;
 
         VentanaResultados resultados = new VentanaResultados();
         resultados.ventanaResultadosListener(this);

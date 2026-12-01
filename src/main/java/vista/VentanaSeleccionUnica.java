@@ -159,7 +159,7 @@ public class VentanaSeleccionUnica extends javax.swing.JFrame {
         txtEnunciado.setRows(5);
         txtEnunciado.setText("Enunciado:");
         txtEnunciado.setOpaque(false);
-        pnlBack.add(txtEnunciado, new org.netbeans.lib.awtextra.AbsoluteConstraints(230, 120, 280, 20));
+        pnlBack.add(txtEnunciado, new org.netbeans.lib.awtextra.AbsoluteConstraints(190, 120, 370, 20));
 
         pnlRetroAlimentacion.setBackground(new java.awt.Color(204, 204, 204));
         pnlRetroAlimentacion.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());

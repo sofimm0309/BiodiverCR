@@ -78,56 +78,60 @@ public class VentanaPrincipal extends javax.swing.JFrame {
 
         pnlBack.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        lblTitulo.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        lblTitulo.setFont(new java.awt.Font("Segoe UI", 1, 24)); // NOI18N
         lblTitulo.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/BioDiverCR_150x50.png"))); // NOI18N
         lblTitulo.setText("BioDiver CR");
         pnlBack.add(lblTitulo, new org.netbeans.lib.awtextra.AbsoluteConstraints(272, 20, 150, 50));
 
-        lblSubtitulo.setFont(new java.awt.Font("Segoe UI Emoji", 1, 14)); // NOI18N
+        lblSubtitulo.setFont(new java.awt.Font("Segoe UI Emoji", 1, 24)); // NOI18N
         lblSubtitulo.setForeground(new java.awt.Color(255, 255, 255));
-        lblSubtitulo.setText("Elige un capitulo");
-        pnlBack.add(lblSubtitulo, new org.netbeans.lib.awtextra.AbsoluteConstraints(290, 180, -1, -1));
+        lblSubtitulo.setText("Elige un capítulo");
+        pnlBack.add(lblSubtitulo, new org.netbeans.lib.awtextra.AbsoluteConstraints(250, 180, -1, -1));
 
-        btnCapitulo3.setFont(new java.awt.Font("Segoe UI Historic", 1, 10)); // NOI18N
+        btnCapitulo3.setBackground(new java.awt.Color(249, 214, 179));
+        btnCapitulo3.setFont(new java.awt.Font("Segoe UI Historic", 1, 14)); // NOI18N
+        btnCapitulo3.setForeground(new java.awt.Color(153, 98, 67));
         btnCapitulo3.setText("Capitulo 1");
         pnlBack.add(btnCapitulo3, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 240, 140, 81));
 
         btnCapitulo1.setBackground(new java.awt.Color(115, 62, 34));
-        btnCapitulo1.setFont(new java.awt.Font("Segoe UI Historic", 1, 10)); // NOI18N
+        btnCapitulo1.setFont(new java.awt.Font("Segoe UI Historic", 1, 14)); // NOI18N
         btnCapitulo1.setForeground(new java.awt.Color(252, 245, 228));
         btnCapitulo1.setText("Capitulo 1");
         btnCapitulo1.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
         pnlBack.add(btnCapitulo1, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 240, 140, 81));
 
-        btnCapitulo2.setFont(new java.awt.Font("Segoe UI Historic", 1, 10)); // NOI18N
+        btnCapitulo2.setFont(new java.awt.Font("Segoe UI Historic", 1, 14)); // NOI18N
         btnCapitulo2.setText("Capitulo 1");
         pnlBack.add(btnCapitulo2, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 240, 140, 81));
 
-        btnCapitulo4.setFont(new java.awt.Font("Segoe UI Historic", 1, 10)); // NOI18N
+        btnCapitulo4.setFont(new java.awt.Font("Segoe UI Historic", 1, 14)); // NOI18N
         btnCapitulo4.setText("Capitulo 1");
         pnlBack.add(btnCapitulo4, new org.netbeans.lib.awtextra.AbsoluteConstraints(500, 240, 140, 81));
 
-        lblDescripcion2.setFont(new java.awt.Font("Segoe UI Emoji", 1, 14)); // NOI18N
-        lblDescripcion2.setForeground(new java.awt.Color(0, 41, 58));
+        lblDescripcion2.setFont(new java.awt.Font("Verdana", 1, 18)); // NOI18N
+        lblDescripcion2.setForeground(new java.awt.Color(255, 219, 126));
         lblDescripcion2.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         lblDescripcion2.setText("Descipcion");
-        pnlBack.add(lblDescripcion2, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 110, 330, -1));
+        pnlBack.add(lblDescripcion2, new org.netbeans.lib.awtextra.AbsoluteConstraints(-20, 110, 760, -1));
 
-        lblDescripcion3.setFont(new java.awt.Font("Segoe UI Emoji", 1, 14)); // NOI18N
-        lblDescripcion3.setForeground(new java.awt.Color(0, 41, 58));
+        lblDescripcion3.setFont(new java.awt.Font("Verdana", 1, 18)); // NOI18N
+        lblDescripcion3.setForeground(new java.awt.Color(255, 219, 126));
         lblDescripcion3.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         lblDescripcion3.setText("Descripcion");
-        pnlBack.add(lblDescripcion3, new org.netbeans.lib.awtextra.AbsoluteConstraints(190, 130, 310, -1));
+        pnlBack.add(lblDescripcion3, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 130, 610, -1));
 
-        lblDescripcion1.setFont(new java.awt.Font("Segoe UI Emoji", 1, 14)); // NOI18N
-        lblDescripcion1.setForeground(new java.awt.Color(0, 41, 58));
+        lblDescripcion1.setFont(new java.awt.Font("Verdana", 1, 18)); // NOI18N
+        lblDescripcion1.setForeground(new java.awt.Color(255, 219, 126));
         lblDescripcion1.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         lblDescripcion1.setText("Descripcion");
-        pnlBack.add(lblDescripcion1, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 90, 330, -1));
+        pnlBack.add(lblDescripcion1, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 90, 630, -1));
 
+        btnVerResultados.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
         btnVerResultados.setText("Ver Resultados");
-        pnlBack.add(btnVerResultados, new org.netbeans.lib.awtextra.AbsoluteConstraints(200, 350, 124, 41));
+        pnlBack.add(btnVerResultados, new org.netbeans.lib.awtextra.AbsoluteConstraints(154, 350, 170, 41));
 
+        btnSalir.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
         btnSalir.setText("Salir");
         pnlBack.add(btnSalir, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 350, 124, 41));
 

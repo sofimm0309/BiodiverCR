@@ -186,7 +186,7 @@ public class VentanaPareo extends javax.swing.JFrame {
         pnlBack.add(btnAtras, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 430, 120, 40));
 
         lblPares.setText("Pares formados: 1 con 2 / 2 con 3 / 3 con 1");
-        pnlBack.add(lblPares, new org.netbeans.lib.awtextra.AbsoluteConstraints(230, 330, 290, 30));
+        pnlBack.add(lblPares, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 330, 420, 30));
 
         lblUnirPareja.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         lblUnirPareja.setText("Une cada Pareja ");
