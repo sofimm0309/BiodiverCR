@@ -69,6 +69,7 @@ public class VentanaLectura extends javax.swing.JFrame {
         lblImagen = new javax.swing.JLabel();
         jScrollPane1 = new javax.swing.JScrollPane();
         txtContenido = new javax.swing.JTextArea();
+        jLabel2 = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setResizable(false);
@@ -84,17 +85,22 @@ public class VentanaLectura extends javax.swing.JFrame {
         pnlBack.add(txtCapitulo, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 30, -1, -1));
 
         btnActividades.setBackground(new java.awt.Color(242, 177, 52));
-        btnActividades.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
+        btnActividades.setFont(new java.awt.Font("SimSun", 1, 18)); // NOI18N
         btnActividades.setForeground(new java.awt.Color(18, 51, 47));
         btnActividades.setText("Empezar Actividades");
         btnActividades.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
-        pnlBack.add(btnActividades, new org.netbeans.lib.awtextra.AbsoluteConstraints(270, 420, 170, 40));
+        btnActividades.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        btnActividades.setFocusPainted(false);
+        btnActividades.addActionListener(this::btnActividadesActionPerformed);
+        pnlBack.add(btnActividades, new org.netbeans.lib.awtextra.AbsoluteConstraints(470, 470, 220, 40));
 
         btnMenu.setBackground(new java.awt.Color(15, 118, 110));
         btnMenu.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
         btnMenu.setForeground(new java.awt.Color(255, 255, 255));
         btnMenu.setText("<");
         btnMenu.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnMenu.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        btnMenu.setFocusPainted(false);
         btnMenu.addActionListener(this::btnMenuActionPerformed);
         pnlBack.add(btnMenu, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 20, 55, 40));
 
@@ -104,7 +110,7 @@ public class VentanaLectura extends javax.swing.JFrame {
         txtObjetivo.setRows(5);
         txtObjetivo.setText("Objetivo\n");
         txtObjetivo.setOpaque(false);
-        pnlBack.add(txtObjetivo, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 80, 390, 60));
+        pnlBack.add(txtObjetivo, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 80, 410, 60));
 
         lblImagen.setText("Imagen");
         lblImagen.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
@@ -119,9 +125,12 @@ public class VentanaLectura extends javax.swing.JFrame {
         txtContenido.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
         jScrollPane1.setViewportView(txtContenido);
 
-        pnlBack.add(jScrollPane1, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 150, 390, 200));
+        pnlBack.add(jScrollPane1, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 150, 410, 200));
 
-        getContentPane().add(pnlBack, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 700, 490));
+        jLabel2.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/pajaro en rama.png"))); // NOI18N
+        pnlBack.add(jLabel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(-10, 320, -1, -1));
+
+        getContentPane().add(pnlBack, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 720, 530));
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
@@ -129,6 +138,10 @@ public class VentanaLectura extends javax.swing.JFrame {
     private void btnMenuActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnMenuActionPerformed
         // TODO add your handling code here:
     }//GEN-LAST:event_btnMenuActionPerformed
+
+    private void btnActividadesActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnActividadesActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnActividadesActionPerformed
 
     /**
      * @param args the command line arguments
@@ -138,6 +151,7 @@ public class VentanaLectura extends javax.swing.JFrame {
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JButton btnActividades;
     private javax.swing.JButton btnMenu;
+    private javax.swing.JLabel jLabel2;
     private javax.swing.JScrollPane jScrollPane1;
     private javax.swing.JLabel lblImagen;
     private javax.swing.JPanel pnlBack;

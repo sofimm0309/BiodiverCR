@@ -139,7 +139,7 @@ public class VentanaSeleccionUnica extends javax.swing.JFrame {
         pnlIndicador.add(indicadorPez);
         indicadorPez.setBounds(0, 0, 30, 20);
 
-        pgbBarra.setBackground(new java.awt.Color(15, 118, 110));
+        pgbBarra.setBackground(new java.awt.Color(153, 153, 0));
         pgbBarra.setForeground(new java.awt.Color(255, 255, 0));
         pgbBarra.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
         pnlIndicador.add(pgbBarra);
@@ -152,6 +152,8 @@ public class VentanaSeleccionUnica extends javax.swing.JFrame {
         btnMenu.setForeground(new java.awt.Color(18, 51, 47));
         btnMenu.setText("Menú");
         btnMenu.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnMenu.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        btnMenu.setFocusPainted(false);
         btnMenu.addActionListener(this::btnMenuActionPerformed);
         pnlBack.add(btnMenu, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 20, 80, 40));
 
@@ -162,54 +164,64 @@ public class VentanaSeleccionUnica extends javax.swing.JFrame {
 
         txtEnunciado.setEditable(false);
         txtEnunciado.setColumns(20);
-        txtEnunciado.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
+        txtEnunciado.setFont(new java.awt.Font("SimSun", 1, 18)); // NOI18N
         txtEnunciado.setForeground(new java.awt.Color(18, 51, 47));
         txtEnunciado.setRows(5);
         txtEnunciado.setText("Enunciado:");
+        txtEnunciado.setCursor(new java.awt.Cursor(java.awt.Cursor.DEFAULT_CURSOR));
         txtEnunciado.setOpaque(false);
-        pnlBack.add(txtEnunciado, new org.netbeans.lib.awtextra.AbsoluteConstraints(190, 120, 370, 20));
+        pnlBack.add(txtEnunciado, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 110, 620, 30));
 
         pnlRetroAlimentacion.setBackground(new java.awt.Color(242, 210, 147));
         pnlRetroAlimentacion.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
         pnlRetroAlimentacion.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         lblResultado.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
-        lblResultado.setForeground(new java.awt.Color(18, 51, 47));
+        lblResultado.setForeground(new java.awt.Color(153, 102, 0));
         lblResultado.setText("Resultado : ");
-        pnlRetroAlimentacion.add(lblResultado, new org.netbeans.lib.awtextra.AbsoluteConstraints(19, 6, 170, -1));
+        pnlRetroAlimentacion.add(lblResultado, new org.netbeans.lib.awtextra.AbsoluteConstraints(19, 6, 280, -1));
 
         lblPuntos.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
-        lblPuntos.setForeground(new java.awt.Color(18, 51, 47));
+        lblPuntos.setForeground(new java.awt.Color(153, 102, 0));
         lblPuntos.setText("puntos :");
-        pnlRetroAlimentacion.add(lblPuntos, new org.netbeans.lib.awtextra.AbsoluteConstraints(200, 4, 150, -1));
+        pnlRetroAlimentacion.add(lblPuntos, new org.netbeans.lib.awtextra.AbsoluteConstraints(310, 0, 150, 30));
 
         txtRetroAlimentacion.setEditable(false);
         txtRetroAlimentacion.setBackground(new java.awt.Color(234, 244, 241));
         txtRetroAlimentacion.setColumns(20);
-        txtRetroAlimentacion.setFont(new java.awt.Font("SimSun", 1, 10)); // NOI18N
+        txtRetroAlimentacion.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
         txtRetroAlimentacion.setForeground(new java.awt.Color(18, 51, 47));
         txtRetroAlimentacion.setRows(5);
         txtRetroAlimentacion.setText("Retroalimentacion:");
-        pnlRetroAlimentacion.add(txtRetroAlimentacion, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 30, 330, 50));
+        pnlRetroAlimentacion.add(txtRetroAlimentacion, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 30, 440, 50));
 
-        pnlBack.add(pnlRetroAlimentacion, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 380, 370, 90));
+        pnlBack.add(pnlRetroAlimentacion, new org.netbeans.lib.awtextra.AbsoluteConstraints(120, 400, 460, 90));
 
         btnOpcion1.setBackground(new java.awt.Color(15, 118, 110));
         btnOpcion1.setFont(new java.awt.Font("SimSun", 1, 18)); // NOI18N
         btnOpcion1.setForeground(new java.awt.Color(255, 255, 255));
         btnOpcion1.setText("Opcion 1");
+        btnOpcion1.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnOpcion1.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        btnOpcion1.setFocusPainted(false);
         pnlBack.add(btnOpcion1, new org.netbeans.lib.awtextra.AbsoluteConstraints(140, 170, 440, 40));
 
         btnOpcion2.setBackground(new java.awt.Color(15, 118, 110));
         btnOpcion2.setFont(new java.awt.Font("SimSun", 1, 18)); // NOI18N
         btnOpcion2.setForeground(new java.awt.Color(255, 255, 255));
         btnOpcion2.setText("Opcion 1");
+        btnOpcion2.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnOpcion2.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        btnOpcion2.setFocusPainted(false);
         pnlBack.add(btnOpcion2, new org.netbeans.lib.awtextra.AbsoluteConstraints(140, 220, 440, 40));
 
         btnOpcion4.setBackground(new java.awt.Color(15, 118, 110));
         btnOpcion4.setFont(new java.awt.Font("SimSun", 1, 18)); // NOI18N
         btnOpcion4.setForeground(new java.awt.Color(255, 255, 255));
         btnOpcion4.setText("Opcion 1");
+        btnOpcion4.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnOpcion4.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        btnOpcion4.setFocusPainted(false);
         pnlBack.add(btnOpcion4, new org.netbeans.lib.awtextra.AbsoluteConstraints(140, 320, 440, 40));
 
         btnAtras.setBackground(new java.awt.Color(242, 177, 52));
@@ -217,27 +229,34 @@ public class VentanaSeleccionUnica extends javax.swing.JFrame {
         btnAtras.setForeground(new java.awt.Color(18, 51, 47));
         btnAtras.setText("Atrás");
         btnAtras.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
-        pnlBack.add(btnAtras, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 430, 120, 40));
+        btnAtras.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        btnAtras.setFocusPainted(false);
+        pnlBack.add(btnAtras, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 450, 80, 40));
 
         btnSiguiente.setBackground(new java.awt.Color(242, 177, 52));
         btnSiguiente.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
         btnSiguiente.setForeground(new java.awt.Color(18, 51, 47));
         btnSiguiente.setText("Siguiente");
         btnSiguiente.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
-        pnlBack.add(btnSiguiente, new org.netbeans.lib.awtextra.AbsoluteConstraints(570, 430, 110, 40));
+        btnSiguiente.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        btnSiguiente.setFocusPainted(false);
+        pnlBack.add(btnSiguiente, new org.netbeans.lib.awtextra.AbsoluteConstraints(600, 450, 100, 40));
 
         lblTiempo.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
         lblTiempo.setForeground(new java.awt.Color(18, 51, 47));
         lblTiempo.setText("Tiempo  00:30");
-        pnlBack.add(lblTiempo, new org.netbeans.lib.awtextra.AbsoluteConstraints(550, 10, 130, 40));
+        pnlBack.add(lblTiempo, new org.netbeans.lib.awtextra.AbsoluteConstraints(550, 40, 130, 40));
 
         btnOpcion3.setBackground(new java.awt.Color(15, 118, 110));
         btnOpcion3.setFont(new java.awt.Font("SimSun", 1, 18)); // NOI18N
         btnOpcion3.setForeground(new java.awt.Color(255, 255, 255));
         btnOpcion3.setText("Opcion 1");
+        btnOpcion3.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnOpcion3.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        btnOpcion3.setFocusPainted(false);
         pnlBack.add(btnOpcion3, new org.netbeans.lib.awtextra.AbsoluteConstraints(140, 270, 440, 40));
 
-        getContentPane().add(pnlBack, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 700, 490));
+        getContentPane().add(pnlBack, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 720, 520));
         pnlBack.getAccessibleContext().setAccessibleParent(pnlBack);
 
         pack();

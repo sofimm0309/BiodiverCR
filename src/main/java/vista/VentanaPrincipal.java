@@ -93,6 +93,8 @@ public class VentanaPrincipal extends javax.swing.JFrame {
         btnCapitulo3.setForeground(new java.awt.Color(163, 127, 0));
         btnCapitulo3.setText("Capitulo 1");
         btnCapitulo3.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnCapitulo3.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        btnCapitulo3.setFocusPainted(false);
         btnCapitulo3.addActionListener(this::btnCapitulo3ActionPerformed);
         pnlBack.add(btnCapitulo3, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 390, 220, 81));
 
@@ -101,6 +103,8 @@ public class VentanaPrincipal extends javax.swing.JFrame {
         btnCapitulo1.setForeground(new java.awt.Color(220, 250, 130));
         btnCapitulo1.setText("Capitulo 1");
         btnCapitulo1.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnCapitulo1.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        btnCapitulo1.setFocusPainted(false);
         btnCapitulo1.addActionListener(this::btnCapitulo1ActionPerformed);
         pnlBack.add(btnCapitulo1, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 300, 220, 81));
 
@@ -109,6 +113,8 @@ public class VentanaPrincipal extends javax.swing.JFrame {
         btnCapitulo2.setForeground(new java.awt.Color(239, 207, 144));
         btnCapitulo2.setText("Capitulo 1");
         btnCapitulo2.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnCapitulo2.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        btnCapitulo2.setFocusPainted(false);
         pnlBack.add(btnCapitulo2, new org.netbeans.lib.awtextra.AbsoluteConstraints(290, 300, 220, 81));
 
         btnCapitulo4.setBackground(new java.awt.Color(2, 140, 231));
@@ -116,6 +122,8 @@ public class VentanaPrincipal extends javax.swing.JFrame {
         btnCapitulo4.setForeground(new java.awt.Color(193, 230, 255));
         btnCapitulo4.setText("Capitulo 1");
         btnCapitulo4.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnCapitulo4.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        btnCapitulo4.setFocusPainted(false);
         btnCapitulo4.addActionListener(this::btnCapitulo4ActionPerformed);
         pnlBack.add(btnCapitulo4, new org.netbeans.lib.awtextra.AbsoluteConstraints(290, 390, 220, 81));
 
@@ -123,7 +131,7 @@ public class VentanaPrincipal extends javax.swing.JFrame {
         lblDescripcion2.setForeground(new java.awt.Color(255, 255, 255));
         lblDescripcion2.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         lblDescripcion2.setText("Descipcion");
-        pnlBack.add(lblDescripcion2, new org.netbeans.lib.awtextra.AbsoluteConstraints(-20, 130, 760, 20));
+        pnlBack.add(lblDescripcion2, new org.netbeans.lib.awtextra.AbsoluteConstraints(-20, 130, 740, 20));
 
         lblDescripcion3.setFont(new java.awt.Font("SimSun", 1, 18)); // NOI18N
         lblDescripcion3.setForeground(new java.awt.Color(255, 255, 255));
@@ -142,13 +150,16 @@ public class VentanaPrincipal extends javax.swing.JFrame {
         btnVerResultados.setForeground(new java.awt.Color(255, 255, 255));
         btnVerResultados.setText("Ver Resultados");
         btnVerResultados.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
-        pnlBack.add(btnVerResultados, new org.netbeans.lib.awtextra.AbsoluteConstraints(500, 30, 170, 41));
+        btnVerResultados.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        btnVerResultados.setFocusPainted(false);
+        pnlBack.add(btnVerResultados, new org.netbeans.lib.awtextra.AbsoluteConstraints(510, 30, 170, 41));
 
         btnSalir.setBackground(new java.awt.Color(0, 123, 206));
         btnSalir.setFont(new java.awt.Font("SimSun", 1, 18)); // NOI18N
         btnSalir.setForeground(new java.awt.Color(255, 255, 255));
         btnSalir.setText("Salir");
         btnSalir.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnSalir.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         btnSalir.setFocusPainted(false);
         btnSalir.addActionListener(this::btnSalirActionPerformed);
         pnlBack.add(btnSalir, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 30, 124, 41));

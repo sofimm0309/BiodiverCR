@@ -37,54 +37,70 @@ public class VentanaConfirmarMenu extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
+        jPanel1 = new javax.swing.JPanel();
         pnlConfirmarMenu = new javax.swing.JPanel();
         lblConfirmarMenu = new javax.swing.JLabel();
         btnSi = new javax.swing.JButton();
         btnNo = new javax.swing.JButton();
+        lapaRoja = new javax.swing.JLabel();
+        jLabel1 = new javax.swing.JLabel();
+
+        javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
+        jPanel1.setLayout(jPanel1Layout);
+        jPanel1Layout.setHorizontalGroup(
+            jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 100, Short.MAX_VALUE)
+        );
+        jPanel1Layout.setVerticalGroup(
+            jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 100, Short.MAX_VALUE)
+        );
 
         setDefaultCloseOperation(javax.swing.WindowConstants.DO_NOTHING_ON_CLOSE);
 
-        pnlConfirmarMenu.setBackground(new java.awt.Color(240, 240, 240));
+        pnlConfirmarMenu.setBackground(new java.awt.Color(245, 249, 240));
         pnlConfirmarMenu.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        lblConfirmarMenu.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
-        lblConfirmarMenu.setForeground(new java.awt.Color(18, 51, 47));
+        lblConfirmarMenu.setFont(new java.awt.Font("SimSun", 1, 18)); // NOI18N
+        lblConfirmarMenu.setForeground(new java.awt.Color(102, 102, 0));
         lblConfirmarMenu.setText("¿Estás seguro de regresar al menú? No se guardará el progreso");
-        pnlConfirmarMenu.add(lblConfirmarMenu, new org.netbeans.lib.awtextra.AbsoluteConstraints(150, 90, 470, 30));
+        pnlConfirmarMenu.add(lblConfirmarMenu, new org.netbeans.lib.awtextra.AbsoluteConstraints(70, 90, 620, 30));
 
-        btnSi.setBackground(new java.awt.Color(242, 177, 52));
-        btnSi.setFont(new java.awt.Font("Dialog", 1, 14)); // NOI18N
-        btnSi.setForeground(new java.awt.Color(18, 51, 47));
+        btnSi.setBackground(new java.awt.Color(165, 199, 115));
+        btnSi.setFont(new java.awt.Font("SimSun", 1, 18)); // NOI18N
+        btnSi.setForeground(new java.awt.Color(0, 153, 0));
         btnSi.setText("Sí");
         btnSi.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnSi.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        btnSi.setFocusPainted(false);
         pnlConfirmarMenu.add(btnSi, new org.netbeans.lib.awtextra.AbsoluteConstraints(195, 135, 140, 40));
 
-        btnNo.setBackground(new java.awt.Color(242, 177, 52));
-        btnNo.setFont(new java.awt.Font("Dialog", 1, 14)); // NOI18N
-        btnNo.setForeground(new java.awt.Color(18, 51, 47));
+        btnNo.setBackground(new java.awt.Color(255, 153, 153));
+        btnNo.setFont(new java.awt.Font("SimSun", 1, 18)); // NOI18N
+        btnNo.setForeground(new java.awt.Color(204, 51, 0));
         btnNo.setText("No");
         btnNo.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnNo.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        btnNo.setFocusPainted(false);
         pnlConfirmarMenu.add(btnNo, new org.netbeans.lib.awtextra.AbsoluteConstraints(365, 135, 140, 40));
+
+        lapaRoja.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/lapa roja pixel.gif"))); // NOI18N
+        lapaRoja.setText("jLabel1");
+        pnlConfirmarMenu.add(lapaRoja, new org.netbeans.lib.awtextra.AbsoluteConstraints(570, 210, 160, -1));
+
+        jLabel1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/palmera.gif"))); // NOI18N
+        jLabel1.setText("jLabel1");
+        pnlConfirmarMenu.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(-80, 230, 420, 250));
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 715, Short.MAX_VALUE)
-            .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                .addGroup(layout.createSequentialGroup()
-                    .addGap(0, 7, Short.MAX_VALUE)
-                    .addComponent(pnlConfirmarMenu, javax.swing.GroupLayout.PREFERRED_SIZE, 700, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addGap(0, 8, Short.MAX_VALUE)))
+            .addComponent(pnlConfirmarMenu, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.PREFERRED_SIZE, 715, Short.MAX_VALUE)
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 400, Short.MAX_VALUE)
-            .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                .addGroup(layout.createSequentialGroup()
-                    .addGap(0, 0, Short.MAX_VALUE)
-                    .addComponent(pnlConfirmarMenu, javax.swing.GroupLayout.PREFERRED_SIZE, 385, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addGap(0, 0, Short.MAX_VALUE)))
+            .addComponent(pnlConfirmarMenu, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.PREFERRED_SIZE, 400, Short.MAX_VALUE)
         );
 
         pack();
@@ -98,6 +114,9 @@ public class VentanaConfirmarMenu extends javax.swing.JFrame {
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JButton btnNo;
     private javax.swing.JButton btnSi;
+    private javax.swing.JLabel jLabel1;
+    private javax.swing.JPanel jPanel1;
+    private javax.swing.JLabel lapaRoja;
     private javax.swing.JLabel lblConfirmarMenu;
     private javax.swing.JPanel pnlConfirmarMenu;
     // End of variables declaration//GEN-END:variables

@@ -75,6 +75,7 @@ public class VentanaResultados extends javax.swing.JFrame {
         lblResultados = new javax.swing.JLabel();
         jScrollPane1 = new javax.swing.JScrollPane();
         txtResultados = new javax.swing.JTextArea();
+        jLabel1 = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setSize(new java.awt.Dimension(1100, 700));
@@ -92,7 +93,7 @@ public class VentanaResultados extends javax.swing.JFrame {
         pnlIndicador.add(indicadorPez);
         indicadorPez.setBounds(0, 0, 30, 20);
 
-        pgbBarra.setBackground(new java.awt.Color(15, 118, 110));
+        pgbBarra.setBackground(new java.awt.Color(153, 153, 0));
         pgbBarra.setForeground(new java.awt.Color(255, 255, 0));
         pgbBarra.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
         pnlIndicador.add(pgbBarra);
@@ -105,42 +106,53 @@ public class VentanaResultados extends javax.swing.JFrame {
         btnNuevoIntento.setForeground(new java.awt.Color(255, 255, 255));
         btnNuevoIntento.setText("Intentar de nuevo");
         btnNuevoIntento.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
-        pnlBack.add(btnNuevoIntento, new org.netbeans.lib.awtextra.AbsoluteConstraints(510, 430, 170, 40));
+        btnNuevoIntento.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        btnNuevoIntento.setFocusPainted(false);
+        pnlBack.add(btnNuevoIntento, new org.netbeans.lib.awtextra.AbsoluteConstraints(520, 450, 140, 40));
 
         btnMenu.setBackground(new java.awt.Color(15, 118, 110));
         btnMenu.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
         btnMenu.setForeground(new java.awt.Color(255, 255, 255));
         btnMenu.setText("Volver al Menú");
         btnMenu.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
-        pnlBack.add(btnMenu, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 430, 140, 40));
+        btnMenu.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        btnMenu.setFocusPainted(false);
+        pnlBack.add(btnMenu, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 450, 130, 40));
 
         lblResultados.setFont(new java.awt.Font("SimSun", 1, 24)); // NOI18N
         lblResultados.setForeground(new java.awt.Color(18, 51, 47));
         lblResultados.setText("RESULTADOS");
-        pnlBack.add(lblResultados, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 30, -1, -1));
+        pnlBack.add(lblResultados, new org.netbeans.lib.awtextra.AbsoluteConstraints(58, 30, 350, -1));
 
-        txtResultados.setBackground(new java.awt.Color(234, 244, 241));
+        txtResultados.setBackground(new java.awt.Color(213, 235, 226));
         txtResultados.setColumns(20);
         txtResultados.setFont(new java.awt.Font("SimSun", 1, 18)); // NOI18N
         txtResultados.setForeground(new java.awt.Color(18, 51, 47));
         txtResultados.setRows(5);
         txtResultados.setText("Resultados");
+        txtResultados.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
         jScrollPane1.setViewportView(txtResultados);
 
-        pnlBack.add(jScrollPane1, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 110, 630, 300));
+        pnlBack.add(jScrollPane1, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 110, 600, 220));
+
+        jLabel1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/jaguar.gif"))); // NOI18N
+        jLabel1.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        pnlBack.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(260, 350, -1, 150));
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addComponent(pnlBack, javax.swing.GroupLayout.PREFERRED_SIZE, 700, javax.swing.GroupLayout.PREFERRED_SIZE)
+            .addComponent(pnlBack, javax.swing.GroupLayout.DEFAULT_SIZE, 714, Short.MAX_VALUE)
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addComponent(pnlBack, javax.swing.GroupLayout.PREFERRED_SIZE, 490, javax.swing.GroupLayout.PREFERRED_SIZE)
+            .addGroup(layout.createSequentialGroup()
+                .addComponent(pnlBack, javax.swing.GroupLayout.PREFERRED_SIZE, 524, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(24, Short.MAX_VALUE))
         );
 
-        setBounds(0, 0, 730, 538);
+        setBounds(0, 0, 730, 557);
     }// </editor-fold>//GEN-END:initComponents
 
     /**
@@ -151,6 +163,7 @@ public class VentanaResultados extends javax.swing.JFrame {
     private javax.swing.JButton btnMenu;
     private javax.swing.JButton btnNuevoIntento;
     private javax.swing.JLabel indicadorPez;
+    private javax.swing.JLabel jLabel1;
     private javax.swing.JScrollPane jScrollPane1;
     private javax.swing.JLabel lblResultados;
     private javax.swing.JProgressBar pgbBarra;

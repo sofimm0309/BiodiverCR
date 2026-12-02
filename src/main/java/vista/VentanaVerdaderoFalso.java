@@ -112,8 +112,10 @@ public class VentanaVerdaderoFalso extends javax.swing.JFrame {
         btnMenu.setForeground(new java.awt.Color(18, 51, 47));
         btnMenu.setText("Menú");
         btnMenu.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnMenu.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        btnMenu.setFocusPainted(false);
         btnMenu.addActionListener(this::btnMenuActionPerformed);
-        pnlBack.add(btnMenu, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 20, 80, 40));
+        pnlBack.add(btnMenu, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 20, 80, 40));
 
         pnlIndicador.setBackground(new java.awt.Color(204, 204, 204));
         pnlIndicador.setLayout(null);
@@ -122,7 +124,7 @@ public class VentanaVerdaderoFalso extends javax.swing.JFrame {
         pnlIndicador.add(indicadorPez);
         indicadorPez.setBounds(0, 0, 30, 20);
 
-        pgbBarra.setBackground(new java.awt.Color(15, 118, 110));
+        pgbBarra.setBackground(new java.awt.Color(153, 153, 0));
         pgbBarra.setForeground(new java.awt.Color(255, 255, 0));
         pgbBarra.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
         pnlIndicador.add(pgbBarra);
@@ -140,25 +142,25 @@ public class VentanaVerdaderoFalso extends javax.swing.JFrame {
         pnlRetroAlimentacion.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         lblResultado.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
-        lblResultado.setForeground(new java.awt.Color(18, 51, 47));
+        lblResultado.setForeground(new java.awt.Color(153, 102, 0));
         lblResultado.setText("Resultado : ");
-        pnlRetroAlimentacion.add(lblResultado, new org.netbeans.lib.awtextra.AbsoluteConstraints(19, 6, 160, -1));
+        pnlRetroAlimentacion.add(lblResultado, new org.netbeans.lib.awtextra.AbsoluteConstraints(19, 6, 360, -1));
 
         lblPuntos.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
-        lblPuntos.setForeground(new java.awt.Color(18, 51, 47));
+        lblPuntos.setForeground(new java.awt.Color(153, 102, 0));
         lblPuntos.setText("puntos :");
-        pnlRetroAlimentacion.add(lblPuntos, new org.netbeans.lib.awtextra.AbsoluteConstraints(200, 4, 130, -1));
+        pnlRetroAlimentacion.add(lblPuntos, new org.netbeans.lib.awtextra.AbsoluteConstraints(390, 0, 130, 30));
 
         txtRetroAlimentacion.setEditable(false);
         txtRetroAlimentacion.setBackground(new java.awt.Color(234, 244, 241));
         txtRetroAlimentacion.setColumns(20);
-        txtRetroAlimentacion.setFont(new java.awt.Font("SimSun", 1, 10)); // NOI18N
+        txtRetroAlimentacion.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
         txtRetroAlimentacion.setForeground(new java.awt.Color(18, 51, 47));
         txtRetroAlimentacion.setRows(5);
         txtRetroAlimentacion.setText("Retroalimentacion:");
-        pnlRetroAlimentacion.add(txtRetroAlimentacion, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 30, 320, 40));
+        pnlRetroAlimentacion.add(txtRetroAlimentacion, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 30, 500, 50));
 
-        pnlBack.add(pnlRetroAlimentacion, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 380, 370, 80));
+        pnlBack.add(pnlRetroAlimentacion, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 370, 520, 90));
 
         txtEnunciado.setEditable(false);
         txtEnunciado.setColumns(20);
@@ -167,46 +169,54 @@ public class VentanaVerdaderoFalso extends javax.swing.JFrame {
         txtEnunciado.setRows(5);
         txtEnunciado.setText("                       Enunciado:");
         txtEnunciado.setOpaque(false);
-        pnlBack.add(txtEnunciado, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 130, 530, 70));
+        pnlBack.add(txtEnunciado, new org.netbeans.lib.awtextra.AbsoluteConstraints(110, 110, 570, 30));
         pnlBack.add(jScrollPane1, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 130, -1, -1));
 
-        btnVerdadero.setBackground(new java.awt.Color(15, 118, 110));
-        btnVerdadero.setFont(new java.awt.Font("SimSun", 1, 18)); // NOI18N
-        btnVerdadero.setForeground(new java.awt.Color(255, 255, 255));
+        btnVerdadero.setBackground(new java.awt.Color(162, 192, 114));
+        btnVerdadero.setFont(new java.awt.Font("SimSun", 1, 24)); // NOI18N
+        btnVerdadero.setForeground(new java.awt.Color(242, 250, 226));
         btnVerdadero.setText("Verdadero");
         btnVerdadero.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
-        pnlBack.add(btnVerdadero, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 210, 230, 90));
+        btnVerdadero.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        btnVerdadero.setFocusPainted(false);
+        pnlBack.add(btnVerdadero, new org.netbeans.lib.awtextra.AbsoluteConstraints(120, 210, 230, 90));
 
-        btnFalso.setBackground(new java.awt.Color(15, 118, 110));
-        btnFalso.setFont(new java.awt.Font("SimSun", 1, 18)); // NOI18N
-        btnFalso.setForeground(new java.awt.Color(255, 255, 255));
+        btnFalso.setBackground(new java.awt.Color(206, 119, 113));
+        btnFalso.setFont(new java.awt.Font("SimSun", 1, 24)); // NOI18N
+        btnFalso.setForeground(new java.awt.Color(153, 51, 0));
         btnFalso.setText("Falso");
         btnFalso.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
-        pnlBack.add(btnFalso, new org.netbeans.lib.awtextra.AbsoluteConstraints(370, 210, 230, 90));
+        btnFalso.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        btnFalso.setFocusPainted(false);
+        pnlBack.add(btnFalso, new org.netbeans.lib.awtextra.AbsoluteConstraints(390, 210, 230, 90));
 
         lblTiempo.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
         lblTiempo.setForeground(new java.awt.Color(18, 51, 47));
         lblTiempo.setText("Tiempo  00:30");
-        pnlBack.add(lblTiempo, new org.netbeans.lib.awtextra.AbsoluteConstraints(560, 10, 120, 40));
+        pnlBack.add(lblTiempo, new org.netbeans.lib.awtextra.AbsoluteConstraints(570, 40, 110, 40));
 
         btnAtras.setBackground(new java.awt.Color(242, 177, 52));
         btnAtras.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
         btnAtras.setForeground(new java.awt.Color(18, 51, 47));
         btnAtras.setText("Atrás");
         btnAtras.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
-        pnlBack.add(btnAtras, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 430, 120, 40));
+        btnAtras.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        btnAtras.setFocusPainted(false);
+        pnlBack.add(btnAtras, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 420, 70, 40));
 
         btnSiguiente.setBackground(new java.awt.Color(242, 177, 52));
         btnSiguiente.setFont(new java.awt.Font("SimSun", 1, 14)); // NOI18N
         btnSiguiente.setForeground(new java.awt.Color(18, 51, 47));
         btnSiguiente.setText("Siguiente");
         btnSiguiente.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnSiguiente.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        btnSiguiente.setFocusPainted(false);
         btnSiguiente.addActionListener(this::btnSiguienteActionPerformed);
-        pnlBack.add(btnSiguiente, new org.netbeans.lib.awtextra.AbsoluteConstraints(570, 430, 110, 40));
+        pnlBack.add(btnSiguiente, new org.netbeans.lib.awtextra.AbsoluteConstraints(640, 420, 90, 40));
 
-        getContentPane().add(pnlBack, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 700, 490));
+        getContentPane().add(pnlBack, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 740, 530));
 
-        setBounds(0, 0, 757, 538);
+        setBounds(0, 0, 755, 520);
     }// </editor-fold>//GEN-END:initComponents
 
     private void btnMenuActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnMenuActionPerformed
