@@ -169,7 +169,7 @@ public class VentanaVerdaderoFalso extends javax.swing.JFrame {
         txtEnunciado.setRows(5);
         txtEnunciado.setText("                       Enunciado:");
         txtEnunciado.setOpaque(false);
-        pnlBack.add(txtEnunciado, new org.netbeans.lib.awtextra.AbsoluteConstraints(110, 110, 570, 30));
+        pnlBack.add(txtEnunciado, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 110, 570, 90));
         pnlBack.add(jScrollPane1, new org.netbeans.lib.awtextra.AbsoluteConstraints(180, 130, -1, -1));
 
         btnVerdadero.setBackground(new java.awt.Color(162, 192, 114));
